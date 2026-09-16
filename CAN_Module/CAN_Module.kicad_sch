@@ -1839,7 +1839,7 @@
 		)
 		(uuid "0ea3de5e-6784-4fcf-b401-fbc89a0b69bc")
 	)
-	(label "CAN_H"
+	(label "CAN_P"
 		(at 201.93 134.62 180)
 		(effects
 			(font
@@ -1859,7 +1859,7 @@
 		)
 		(uuid "152a7121-f68a-4334-b157-16415a474e4f")
 	)
-	(label "CAN_H"
+	(label "CAN_P"
 		(at 163.83 93.98 0)
 		(effects
 			(font
@@ -1869,7 +1869,7 @@
 		)
 		(uuid "16d6fc6c-1665-4bbf-b9ef-528e6a5b5d2e")
 	)
-	(label "CAN_L"
+	(label "CAN_N"
 		(at 163.83 96.52 0)
 		(effects
 			(font
@@ -1929,7 +1929,7 @@
 		)
 		(uuid "669555d9-406a-43e3-8d51-c9afcbedfda2")
 	)
-	(label "CAN_L"
+	(label "CAN_N"
 		(at 107.95 152.4 0)
 		(effects
 			(font
@@ -2009,7 +2009,7 @@
 		)
 		(uuid "d026af6e-819a-4d81-a7df-0295c4684f5b")
 	)
-	(label "CAN_H"
+	(label "CAN_P"
 		(at 107.95 149.86 0)
 		(effects
 			(font
@@ -2029,7 +2029,7 @@
 		)
 		(uuid "e6081c5a-01eb-478c-b83d-6496504983b2")
 	)
-	(label "CAN_L"
+	(label "CAN_N"
 		(at 201.93 144.78 180)
 		(effects
 			(font
