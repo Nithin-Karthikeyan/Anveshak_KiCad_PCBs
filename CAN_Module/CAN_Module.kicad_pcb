@@ -2900,7 +2900,7 @@
 		(property "Reference" "Input_Headers1"
 			(at -0.5 2.42 0)
 			(layer "B.SilkS")
-			(uuid "0a010688-8512-4153-a0ca-3b0bd82ed313")
+			(uuid "7ddeb742-82da-448f-9a50-43b14931fe38")
 			(effects
 				(font
 					(size 0.5 0.5)
@@ -2912,7 +2912,7 @@
 		(property "Value" "Input_Headers"
 			(at 0 -12.54 0)
 			(layer "B.Fab")
-			(uuid "e9189fd8-ba01-43a6-a008-322fe894e95e")
+			(uuid "5c956a4c-37e3-4b10-b459-f3ed1cb0d582")
 			(effects
 				(font
 					(size 1 1)
@@ -2925,7 +2925,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "1ef77856-c4b7-47e9-afc7-8041600bf371")
+			(uuid "2b8ba36b-79fb-439a-a171-44e7ef771861")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2937,7 +2937,7 @@
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "ba9520b9-df9f-4565-90c1-2dcf44180072")
+			(uuid "4433b75a-70d3-4a99-81dc-5c85866cc29c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3560,22 +3560,6 @@
 		(layers "F.Cu" "B.Cu")
 		(net "GND")
 		(uuid "da61b79a-89c3-47d1-a84a-36953675dc18")
-	)
-	(segment
-		(start 159.912 102.725)
-		(end 161.944 102.725)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "GND")
-		(uuid "7d31f554-3c67-4072-921b-40f935d8086e")
-	)
-	(segment
-		(start 161.944 102)
-		(end 162.052 102.108)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "GND")
-		(uuid "94a3c16f-50e8-4b9a-a933-b23521674fbb")
 	)
 	(segment
 		(start 147.262313 97.593687)
