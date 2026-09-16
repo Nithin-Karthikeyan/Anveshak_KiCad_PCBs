@@ -150,7 +150,7 @@
         "min_microvia_drill": 0.1,
         "min_resolved_spokes": 2,
         "min_silk_clearance": 0.0,
-        "min_text_height": 0.8,
+        "min_text_height": 0.5,
         "min_text_thickness": 0.08,
         "min_through_hole_diameter": 0.3,
         "min_track_width": 0.2,
@@ -661,7 +661,7 @@
         "uuid": "05a25149-2e39-4c99-b649-276f5052de6c"
       }
     ],
-    "used_designators": "#PWR7",
+    "used_designators": "Resistor_Selector1,VCC_Selector1,Term_Res1,VCC_Cap1,Input_Headers1,Pin_5_Selector1,5V_LED1,3v3_LED1,CAN_Bus_Headers1,#FLG1-2,IC1,120ohm_Resistor_Selector1,Pin_5_Cap1,#PWR7",
     "variants": []
   },
   "sheets": [
