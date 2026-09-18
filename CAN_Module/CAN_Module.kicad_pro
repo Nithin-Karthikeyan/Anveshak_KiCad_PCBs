@@ -146,7 +146,7 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.15,
+        "min_clearance": 0.254,
         "min_connection": 0.0,
         "min_copper_edge_clearance": 0.381,
         "min_groove_width": 0.0,
@@ -159,7 +159,7 @@
         "min_text_height": 0.5,
         "min_text_thickness": 0.08,
         "min_through_hole_diameter": 0.35,
-        "min_track_width": 0.15,
+        "min_track_width": 0.254,
         "min_via_annular_width": 0.1,
         "min_via_diameter": 0.6,
         "solder_mask_to_copper_clearance": 0.0,
@@ -530,13 +530,45 @@
         "wire_width": 6
       },
       {
-        "diff_pair_gap": 0.3,
-        "diff_pair_width": 0.25,
+        "clearance": 0.3048,
+        "diff_pair_gap": 0.254,
+        "diff_pair_width": 0.3048,
+        "microvia_diameter": 0.15,
+        "microvia_drill": 0.1,
         "name": "CAN_Bus",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.254,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.35
+      },
+      {
+        "clearance": 0.254,
+        "microvia_diameter": 0.15,
+        "microvia_drill": 0.1,
+        "name": "Power",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.508,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.35
+      },
+      {
+        "clearance": 0.254,
+        "microvia_diameter": 0.15,
+        "microvia_drill": 0.1,
+        "name": "Signals",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "tuning_profile": ""
+        "track_width": 0.254,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.35
       }
     ],
     "meta": {
@@ -547,11 +579,55 @@
     "netclass_patterns": [
       {
         "netclass": "CAN_Bus",
-        "pattern": "CAN_P"
+        "pattern": "/CAN_P"
       },
       {
         "netclass": "CAN_Bus",
-        "pattern": "CAN_N"
+        "pattern": "/CAN_N"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/3v3"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/5V"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/VCC_IC"
+      },
+      {
+        "netclass": "Signals",
+        "pattern": "/IC_Pin5"
+      },
+      {
+        "netclass": "Signals",
+        "pattern": "/TXD"
+      },
+      {
+        "netclass": "Signals",
+        "pattern": "/RXD"
+      },
+      {
+        "netclass": "Signals",
+        "pattern": "Net-(3v3_LED1-A)"
+      },
+      {
+        "netclass": "Signals",
+        "pattern": "Net-(5V_LED1-A)"
+      },
+      {
+        "netclass": "Signals",
+        "pattern": "Net-(IC1-Rs)"
+      },
+      {
+        "netclass": "Signals",
+        "pattern": "Net-(Resistor_Selector1-Pin_2)"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "GND"
       }
     ]
   },
@@ -714,7 +790,7 @@
         "uuid": "05a25149-2e39-4c99-b649-276f5052de6c"
       }
     ],
-    "used_designators": "Resistor_Selector1,VCC_Selector1,Term_Res1,VCC_Cap1,Input_Headers1,Pin_5_Selector1,5V_LED1,3v3_LED1,CAN_Bus_Headers1,#FLG1-2,IC1,120ohm_Resistor_Selector1,Pin_5_Cap1,#PWR7",
+    "used_designators": "Resistor_Selector1,VCC_Selector1,Term_Res1,VCC_Cap1,Input_Headers1,Pin_5_Selector1,5V_LED1,3v3_LED1,CAN_Bus_Headers1,#FLG1-2,#PWR7,Pin_5_Cap1,120ohm_Resistor_Selector1,IC1",
     "variants": []
   },
   "sheets": [
