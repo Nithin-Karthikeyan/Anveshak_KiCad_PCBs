@@ -10,4 +10,4 @@ _autosave-*
 .history/*
 
 # Caches
-fp-info-cache
+fp-info-cache.history/
