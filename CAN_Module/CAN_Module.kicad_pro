@@ -790,7 +790,7 @@
         "uuid": "05a25149-2e39-4c99-b649-276f5052de6c"
       }
     ],
-    "used_designators": "Resistor_Selector1,VCC_Selector1,Term_Res1,VCC_Cap1,Input_Headers1,Pin_5_Selector1,5V_LED1,3v3_LED1,CAN_Bus_Headers1,#FLG1-2,#PWR7,Pin_5_Cap1,120ohm_Resistor_Selector1,IC1",
+    "used_designators": "Resistor_Selector1,VCC_Selector1,Term_Res1,VCC_Cap1,Input_Headers1,Pin_5_Selector1,5V_LED1,3v3_LED1,CAN_Bus_Headers1,#FLG1-2,#PWR7,Pin_5_Cap1,IC1,120ohm_Resistor_Selector1",
     "variants": []
   },
   "sheets": [
