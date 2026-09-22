@@ -680,7 +680,7 @@
         "uuid": "974731d4-3415-4b62-a126-0ba66bf15524"
       }
     ],
-    "used_designators": "PWR_LED1,VBUS_LED1,R1-11,U1-3,C1-18,SW1-5,Re1,D1-2,#PWR1-38,Y1-2,R_Ext1,J1-7",
+    "used_designators": "PWR_LED1,VBUS_LED1,R1-15,U1-3,C1-18,SW1-5,Q1,Y1-2,D1-5,#PWR1-45,Re1,R_Ext1,J1-9",
     "variants": []
   },
   "sheets": [
