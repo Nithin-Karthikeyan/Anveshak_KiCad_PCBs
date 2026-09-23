@@ -78,7 +78,7 @@
         {
           "gap": 0.1524,
           "via_gap": 0.1524,
-          "width": 0.77
+          "width": 0.31
         }
       ],
       "drc_exclusions": [],
@@ -705,7 +705,7 @@
         "uuid": "974731d4-3415-4b62-a126-0ba66bf15524"
       }
     ],
-    "used_designators": "#FLG1-4,R1-11,R16,VBUS_LED1,U1-3,SW1-5,C1-18,Y1-2,#PWR1-33,#PWR46,D1-2,Re1,PWR_LED1,R_Ext1,J1",
+    "used_designators": "#FLG1-4,PWR_LED1,R1-11,R16,VBUS_LED1,U1-3,SW1-5,C1-18,Y1-2,#PWR1-33,#PWR46,D1-2,Re1,R_Ext1,J1",
     "variants": []
   },
   "sheets": [

@@ -8165,16 +8165,6 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 27.94) (xy 80.01 27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1abaf129-e8d1-4dbe-a695-eb0c91284df6")
-	)
-	(wire
-		(pts
 			(xy 153.67 67.31) (xy 156.21 67.31)
 		)
 		(stroke
@@ -8295,6 +8285,16 @@
 	)
 	(wire
 		(pts
+			(xy 267.97 67.31) (xy 271.78 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a53bdad-8e98-4ef6-b8cb-98ad23405603")
+	)
+	(wire
+		(pts
 			(xy 81.28 99.06) (xy 87.63 99.06)
 		)
 		(stroke
@@ -8335,16 +8335,6 @@
 	)
 	(wire
 		(pts
-			(xy 267.97 69.85) (xy 271.78 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2ee5fdb6-ae28-4c21-8c67-8485727294df")
-	)
-	(wire
-		(pts
 			(xy 153.67 39.37) (xy 153.67 41.91)
 		)
 		(stroke
@@ -8352,6 +8342,16 @@
 			(type default)
 		)
 		(uuid "2f9a1927-b563-4c67-9142-bc2937640abe")
+	)
+	(wire
+		(pts
+			(xy 267.97 69.85) (xy 271.78 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "317198d8-f167-4464-9b30-6351624d11ec")
 	)
 	(wire
 		(pts
@@ -8442,6 +8442,16 @@
 			(type default)
 		)
 		(uuid "39303287-776c-4d54-9c84-1846b2c8e2d9")
+	)
+	(wire
+		(pts
+			(xy 74.93 27.94) (xy 80.01 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "393d223e-1f5e-47a9-a6a2-ba058016b2a2")
 	)
 	(wire
 		(pts
@@ -9415,16 +9425,6 @@
 	)
 	(wire
 		(pts
-			(xy 267.97 67.31) (xy 271.78 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "94f68711-874e-4b2e-a5fb-d3f30a98bc6c")
-	)
-	(wire
-		(pts
 			(xy 209.55 157.48) (xy 213.36 157.48)
 		)
 		(stroke
@@ -10125,16 +10125,6 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 88.9) (xy 212.09 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e2dbda39-7be4-4795-afa2-21c30c38c2b1")
-	)
-	(wire
-		(pts
 			(xy 24.13 44.45) (xy 26.67 44.45)
 		)
 		(stroke
@@ -10643,16 +10633,6 @@
 		)
 		(uuid "222b2221-ff11-43c6-8a7e-832e0d2a7e67")
 	)
-	(label "SWCLK"
-		(at 271.78 69.85 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "225ec802-4397-4e07-b0df-3601eb63b3a6")
-	)
 	(label "PB_5"
 		(at 271.78 90.17 0)
 		(effects
@@ -10733,16 +10713,6 @@
 		)
 		(uuid "33ea2225-830c-44b6-bd02-c54e6f591d71")
 	)
-	(label ""
-		(at 267.97 67.31 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "34b6a0c2-c566-4b5c-84ab-604a12399ce9")
-	)
 	(label "CAN1_RX"
 		(at 129.54 72.39 0)
 		(effects
@@ -10792,6 +10762,16 @@
 			(justify left bottom)
 		)
 		(uuid "3b896865-315c-4c36-a49d-4da42908339d")
+	)
+	(label "SWCLK"
+		(at 271.78 69.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3d1a3696-12b6-4a67-b55b-8abc4b3cb04c")
 	)
 	(label "PC_9"
 		(at 156.21 49.53 0)
@@ -11453,6 +11433,16 @@
 		)
 		(uuid "df67362b-7cd0-47dd-be42-75a46dc86e7b")
 	)
+	(label "SWDIO"
+		(at 271.78 67.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "df9100ca-a740-4261-8e8a-b9fad6ee3d32")
+	)
 	(label "I2C2_SCL"
 		(at 119.38 24.13 0)
 		(effects
@@ -11542,16 +11532,6 @@
 			(justify right bottom)
 		)
 		(uuid "e7ff8404-7364-46e5-9841-6d7ecd1f07d7")
-	)
-	(label "SWDIO"
-		(at 267.97 67.31 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f10a17d3-0ff7-4e4b-a08b-5e7d9cee1b7e")
 	)
 	(label "nFault_1"
 		(at 223.52 72.39 180)
