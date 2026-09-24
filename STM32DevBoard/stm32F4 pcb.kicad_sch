@@ -8185,6 +8185,16 @@
 	)
 	(wire
 		(pts
+			(xy 158.75 185.42) (xy 160.02 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b2f5203-350a-4673-b28f-3eb0d190f162")
+	)
+	(wire
+		(pts
 			(xy 41.91 135.89) (xy 49.53 135.89)
 		)
 		(stroke
@@ -8423,6 +8433,16 @@
 		)
 		(uuid "37ad04e3-cbb8-4512-af32-fecbb8ae4665")
 	)
+	(polyline
+		(pts
+			(xy 177.038 197.866) (xy 142.24 197.866)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3806a1bd-9f0a-47cc-bde7-407ac28c7eac")
+	)
 	(wire
 		(pts
 			(xy 127 67.31) (xy 129.54 67.31)
@@ -8472,6 +8492,16 @@
 			(type default)
 		)
 		(uuid "3adf6528-701a-4d43-bb7b-b90aafbc529a")
+	)
+	(polyline
+		(pts
+			(xy 142.24 197.866) (xy 142.24 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3afe5739-fe10-45cf-8293-c51ba2671b9c")
 	)
 	(wire
 		(pts
@@ -8743,6 +8773,16 @@
 		)
 		(uuid "591841cc-f4c4-492c-8b1e-ca71739f0b11")
 	)
+	(polyline
+		(pts
+			(xy 142.24 167.386) (xy 177.038 167.386)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a643559-a2fd-4fdf-94f0-776f7e41178f")
+	)
 	(wire
 		(pts
 			(xy 267.97 92.71) (xy 271.78 92.71)
@@ -8902,6 +8942,16 @@
 			(type default)
 		)
 		(uuid "623c8bda-87e4-4bab-968e-07924db81c42")
+	)
+	(wire
+		(pts
+			(xy 167.64 185.42) (xy 170.18 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "640e10eb-f960-4aee-9f4e-419efc998f6d")
 	)
 	(wire
 		(pts
@@ -9072,6 +9122,16 @@
 			(type default)
 		)
 		(uuid "74ac2061-cf99-498f-b0d6-1dfcc0b41fd1")
+	)
+	(wire
+		(pts
+			(xy 160.02 173.99) (xy 161.29 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7524a409-fe1b-4cd2-9ffb-6fcbeb22e3d1")
 	)
 	(wire
 		(pts
@@ -9442,6 +9502,16 @@
 			(type default)
 		)
 		(uuid "9ba8286f-92b4-47a0-b5e2-5a0b503e1db4")
+	)
+	(wire
+		(pts
+			(xy 146.05 185.42) (xy 151.13 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9dfb6b2a-4e4b-4be6-84ce-5c64faeef2f1")
 	)
 	(wire
 		(pts
@@ -9835,6 +9905,16 @@
 	)
 	(wire
 		(pts
+			(xy 147.32 173.99) (xy 152.4 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1287b0a-5d4a-4933-b8cb-169221c3ed4f")
+	)
+	(wire
+		(pts
 			(xy 199.39 20.32) (xy 200.66 20.32)
 		)
 		(stroke
@@ -9952,6 +10032,16 @@
 			(type default)
 		)
 		(uuid "d0ea933e-7245-441f-a990-5629674eef83")
+	)
+	(wire
+		(pts
+			(xy 168.91 173.99) (xy 171.45 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d18bb038-400c-4615-88ca-a99de4ad51b1")
 	)
 	(wire
 		(pts
@@ -10292,6 +10382,16 @@
 			(type default)
 		)
 		(uuid "ee065bd4-1fec-4569-b4e8-003820e9eb44")
+	)
+	(polyline
+		(pts
+			(xy 177.038 167.386) (xy 177.038 197.866)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eeae7b72-3db5-4795-a86a-2399b6f6affe")
 	)
 	(wire
 		(pts
@@ -10983,6 +11083,16 @@
 		)
 		(uuid "74095461-f9cc-4dc9-a213-dd5bb146c0e1")
 	)
+	(label "PC_9"
+		(at 171.45 173.99 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "75ef68bb-b64a-4144-af09-35f5b5770061")
+	)
 	(label "SWCLK"
 		(at 80.01 30.48 0)
 		(effects
@@ -11552,6 +11662,16 @@
 			(justify left bottom)
 		)
 		(uuid "f67f870d-02b8-4ee2-ab18-211e2ea4da83")
+	)
+	(label "PA_8"
+		(at 170.18 185.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f6962b20-b848-4726-a62d-de759ad3eb48")
 	)
 	(label "CAN1_TX"
 		(at 271.78 100.33 0)
@@ -12391,6 +12511,85 @@
 			(project "stm32F4 pcb"
 				(path "/974731d4-3415-4b62-a126-0ba66bf15524"
 					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 165.1 173.99 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "223dcfca-5b01-4a25-ae20-28790c9d9d0a")
+		(property "Reference" "R17"
+			(at 164.846 170.434 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1K"
+			(at 164.846 172.212 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 165.1 175.768 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 165.1 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 165.1 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1bb9a955-3b77-4e4f-98c9-b5c3303cd295")
+		)
+		(pin "1"
+			(uuid "b3b7c01f-ed0e-41da-b532-6084ac9368fa")
+		)
+		(instances
+			(project "stm32F4 pcb"
+				(path "/974731d4-3415-4b62-a126-0ba66bf15524"
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -16163,6 +16362,97 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:LED")
+		(at 156.21 173.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "88fe8e3d-de40-4f00-ab24-55f83a232d8b")
+		(property "Reference" "PC9_LED1"
+			(at 156.21 171.704 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 153.67 171.958 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
+			(at 156.21 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 156.21 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 156.21 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 156.21 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "23d2901a-8b5c-46d3-95cc-9c964991ee46")
+		)
+		(pin "1"
+			(uuid "bc938f87-09c4-48eb-b84a-fea4703e8aa2")
+		)
+		(instances
+			(project "stm32F4 pcb"
+				(path "/974731d4-3415-4b62-a126-0ba66bf15524"
+					(reference "PC9_LED1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 138.43 140.97 180)
 		(unit 1)
@@ -17056,6 +17346,84 @@
 			(project "stm32F4 pcb"
 				(path "/974731d4-3415-4b62-a126-0ba66bf15524"
 					(reference "#PWR030")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 147.32 173.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9f4465bb-4ce4-44bd-bdfe-06586d3cb491")
+		(property "Reference" "#PWR047"
+			(at 147.32 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 147.32 179.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 147.32 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 147.32 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cde1cc52-918b-42af-9c4d-31da3602e127")
+		)
+		(instances
+			(project "stm32F4 pcb"
+				(path "/974731d4-3415-4b62-a126-0ba66bf15524"
+					(reference "#PWR047")
 					(unit 1)
 				)
 			)
@@ -18893,6 +19261,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 163.83 185.42 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cbac694c-5de3-4e35-af1c-5267e2aa89d5")
+		(property "Reference" "R18"
+			(at 163.576 181.864 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1K"
+			(at 163.576 183.642 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 163.83 187.198 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 163.83 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 163.83 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a9aa7eb3-d926-4aa1-b61e-922202d8e3bc")
+		)
+		(pin "1"
+			(uuid "644da01b-03cc-45c2-b592-e819bafc4f45")
+		)
+		(instances
+			(project "stm32F4 pcb"
+				(path "/974731d4-3415-4b62-a126-0ba66bf15524"
+					(reference "R18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:Conn_01x01_Pin")
 		(at 147.32 21.59 180)
 		(unit 1)
@@ -19440,6 +19887,97 @@
 			(project "stm32F4 pcb"
 				(path "/974731d4-3415-4b62-a126-0ba66bf15524"
 					(reference "R12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 154.94 185.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d89e2af5-80c9-465e-9bc6-2e3777be48a2")
+		(property "Reference" "PA8_LED1"
+			(at 154.94 183.134 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 152.4 183.388 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
+			(at 154.94 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 154.94 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 154.94 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 154.94 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "cba95a57-15db-4728-a708-0568d2997fa7")
+		)
+		(pin "1"
+			(uuid "495c2f35-26cf-4e3c-a536-a16d78cf5911")
+		)
+		(instances
+			(project "stm32F4 pcb"
+				(path "/974731d4-3415-4b62-a126-0ba66bf15524"
+					(reference "PA8_LED1")
 					(unit 1)
 				)
 			)
@@ -20084,6 +20622,84 @@
 			(project "stm32F4 pcb"
 				(path "/974731d4-3415-4b62-a126-0ba66bf15524"
 					(reference "#PWR016")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 146.05 185.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e4a378a9-2671-49fc-b892-31ae7993ee77")
+		(property "Reference" "#PWR049"
+			(at 146.05 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 146.05 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 146.05 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 146.05 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 146.05 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "84ce25c5-6f88-4c68-94a2-196b52b5cb86")
+		)
+		(instances
+			(project "stm32F4 pcb"
+				(path "/974731d4-3415-4b62-a126-0ba66bf15524"
+					(reference "#PWR049")
 					(unit 1)
 				)
 			)
