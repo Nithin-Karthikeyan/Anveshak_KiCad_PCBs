@@ -11,3 +11,8 @@ _autosave-*
 
 # Caches
 fp-info-cache.history/
+
+.history/
+*.OLD
+_restore_backup_*/
+.DS_Store
