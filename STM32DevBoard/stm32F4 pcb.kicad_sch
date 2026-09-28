@@ -7845,10 +7845,10 @@
 		(uuid "2f8574fe-b77d-491c-ae59-d87291d3a1f3")
 	)
 	(junction
-		(at 115.57 181.61)
+		(at 102.87 181.61)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "30af15aa-0429-4951-8738-2849562f4911")
+		(uuid "31dd19de-5d05-43c4-9312-c2e4c36af178")
 	)
 	(junction
 		(at 157.48 137.16)
@@ -8109,10 +8109,10 @@
 		(uuid "d40480f6-f3e4-41fb-8a80-bcfdcac1c352")
 	)
 	(junction
-		(at 102.87 181.61)
+		(at 115.57 181.61)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "d52aabfe-43e9-474e-86f1-b31047b6abcd")
+		(uuid "d4e97acc-4b48-4eaa-8860-3aa180bbe3f5")
 	)
 	(junction
 		(at 213.36 146.05)
@@ -8481,16 +8481,6 @@
 			(type default)
 		)
 		(uuid "1b1617ee-6cee-446d-a8c2-83167962d2de")
-	)
-	(wire
-		(pts
-			(xy 158.75 185.42) (xy 160.02 185.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1b2f5203-350a-4673-b28f-3eb0d190f162")
 	)
 	(wire
 		(pts
@@ -8874,6 +8864,16 @@
 	)
 	(wire
 		(pts
+			(xy 102.87 181.61) (xy 115.57 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4308606e-c97e-4ea6-a3a6-169e1f8faed6")
+	)
+	(wire
+		(pts
 			(xy 157.48 137.16) (xy 166.37 137.16)
 		)
 		(stroke
@@ -8891,6 +8891,16 @@
 			(type default)
 		)
 		(uuid "43564efb-006b-4816-8d65-92b10781fadb")
+	)
+	(wire
+		(pts
+			(xy 171.45 170.18) (xy 171.45 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "453e8764-79a5-47a9-aa1b-8bc0796f351c")
 	)
 	(wire
 		(pts
@@ -8961,6 +8971,16 @@
 			(type default)
 		)
 		(uuid "4d430f3b-c05b-47a4-b913-2d9e3f612f03")
+	)
+	(wire
+		(pts
+			(xy 147.32 173.99) (xy 152.4 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d71d7df-45df-4b7c-bc27-173858941a50")
 	)
 	(wire
 		(pts
@@ -9244,16 +9264,6 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 185.42) (xy 170.18 185.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "640e10eb-f960-4aee-9f4e-419efc998f6d")
-	)
-	(wire
-		(pts
 			(xy 223.52 85.09) (xy 227.33 85.09)
 		)
 		(stroke
@@ -9341,6 +9351,16 @@
 			(type default)
 		)
 		(uuid "6e53cbcb-d722-4b9c-8c62-44f993cc6d7f")
+	)
+	(wire
+		(pts
+			(xy 160.02 173.99) (xy 163.83 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ed7322a-d6be-43c2-a5b2-d5d4d30b9937")
 	)
 	(wire
 		(pts
@@ -9434,16 +9454,6 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 173.99) (xy 161.29 173.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7524a409-fe1b-4cd2-9ffb-6fcbeb22e3d1")
-	)
-	(wire
-		(pts
 			(xy 44.45 162.56) (xy 45.72 162.56)
 		)
 		(stroke
@@ -9471,6 +9481,16 @@
 			(type default)
 		)
 		(uuid "78935041-8f48-4823-a393-fbac5e98c062")
+	)
+	(wire
+		(pts
+			(xy 158.75 185.42) (xy 160.02 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79331a47-2709-4203-8ff2-e2d7316c8002")
 	)
 	(wire
 		(pts
@@ -9791,6 +9811,16 @@
 			(type default)
 		)
 		(uuid "9ba8286f-92b4-47a0-b5e2-5a0b503e1db4")
+	)
+	(wire
+		(pts
+			(xy 167.64 185.42) (xy 170.18 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9cf8d768-492b-414f-a371-6d7eafcd6405")
 	)
 	(wire
 		(pts
@@ -10144,6 +10174,16 @@
 	)
 	(wire
 		(pts
+			(xy 95.25 181.61) (xy 102.87 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bfcb6b6e-68c7-4fd5-bf10-f5ce8b245000")
+	)
+	(wire
+		(pts
 			(xy 267.97 102.87) (xy 271.78 102.87)
 		)
 		(stroke
@@ -10151,16 +10191,6 @@
 			(type default)
 		)
 		(uuid "c084d542-9f22-4166-8e8c-2a2cd258c9f5")
-	)
-	(wire
-		(pts
-			(xy 147.32 173.99) (xy 152.4 173.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c1287b0a-5d4a-4933-b8cb-169221c3ed4f")
 	)
 	(wire
 		(pts
@@ -10264,16 +10294,6 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 173.99) (xy 170.18 173.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d18bb038-400c-4615-88ca-a99de4ad51b1")
-	)
-	(wire
-		(pts
 			(xy 121.92 72.39) (xy 124.46 72.39)
 		)
 		(stroke
@@ -10344,6 +10364,16 @@
 	)
 	(wire
 		(pts
+			(xy 170.18 182.88) (xy 170.18 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d99fd04d-af8f-4a43-adfc-f1a6b8af926a")
+	)
+	(wire
+		(pts
 			(xy 48.26 80.01) (xy 48.26 83.82)
 		)
 		(stroke
@@ -10351,16 +10381,6 @@
 			(type default)
 		)
 		(uuid "d9bf4d42-72c8-4825-8d17-454a172c73e2")
-	)
-	(wire
-		(pts
-			(xy 95.25 181.61) (xy 102.87 181.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "da9f5072-0f0a-49de-aadb-4b672ba3c1b8")
 	)
 	(wire
 		(pts
@@ -10641,16 +10661,6 @@
 			(type default)
 		)
 		(uuid "efff78b1-5889-4a34-aae0-2bca61f9c255")
-	)
-	(wire
-		(pts
-			(xy 102.87 181.61) (xy 115.57 181.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f01ffcac-6447-4f2d-8a31-bebccea689be")
 	)
 	(wire
 		(pts
@@ -11813,7 +11823,7 @@
 		(uuid "f67f870d-02b8-4ee2-ab18-211e2ea4da83")
 	)
 	(label "PA_8"
-		(at 170.18 185.42 0)
+		(at 170.18 182.88 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11843,7 +11853,7 @@
 		(uuid "f95236d0-ab6e-440c-9d27-08fe087da47d")
 	)
 	(label "PA_10"
-		(at 170.18 173.99 0)
+		(at 171.45 170.18 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12582,7 +12592,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 165.1 173.99 90)
+		(at 167.64 173.99 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12592,7 +12602,7 @@
 		(dnp no)
 		(uuid "223dcfca-5b01-4a25-ae20-28790c9d9d0a")
 		(property "Reference" "R17"
-			(at 164.846 170.434 90)
+			(at 167.64 176.022 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12602,7 +12612,7 @@
 			)
 		)
 		(property "Value" "1K"
-			(at 164.846 172.212 90)
+			(at 167.386 172.212 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12612,7 +12622,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 165.1 175.768 90)
+			(at 167.64 175.768 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12623,7 +12633,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 165.1 173.99 0)
+			(at 167.64 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12634,7 +12644,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 165.1 173.99 0)
+			(at 167.64 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13193,7 +13203,7 @@
 		(dnp no)
 		(uuid "30539f71-7a44-4818-bd18-a6e019f107c3")
 		(property "Reference" "R16"
-			(at 213.868 159.766 0)
+			(at 216.916 154.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15286,7 +15296,7 @@
 		(dnp no)
 		(uuid "5c73a7af-d4b1-4fe3-9e84-12eb7637ba78")
 		(property "Reference" "R10"
-			(at 197.104 158.242 0)
+			(at 200.152 152.146 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16393,7 +16403,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "88fe8e3d-de40-4f00-ab24-55f83a232d8b")
-		(property "Reference" "PC9_LED1"
+		(property "Reference" "LED2"
 			(at 156.21 171.704 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16467,7 +16477,7 @@
 		(instances
 			(project "stm32F4 pcb"
 				(path "/974731d4-3415-4b62-a126-0ba66bf15524"
-					(reference "PC9_LED1")
+					(reference "LED2")
 					(unit 1)
 				)
 			)
@@ -17223,7 +17233,7 @@
 		(dnp no)
 		(uuid "97056ea3-8896-4fe1-a2ab-f0145aa2fbb0")
 		(property "Reference" "R14"
-			(at 203.708 160.02 0)
+			(at 207.772 154.178 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17929,7 +17939,7 @@
 		(dnp no)
 		(uuid "ae06b45e-a0b3-417e-a74f-e53c3bf494c0")
 		(property "Reference" "R13"
-			(at 201.93 160.02 0)
+			(at 203.454 154.432 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19051,7 +19061,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c8dce370-4bc0-440c-951a-3698f8f50d04")
-		(property "Reference" "VBUS_LED1"
+		(property "Reference" "LED_4"
 			(at 29.21 98.044 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19125,7 +19135,7 @@
 		(instances
 			(project "stm32F4 pcb"
 				(path "/974731d4-3415-4b62-a126-0ba66bf15524"
-					(reference "VBUS_LED1")
+					(reference "LED_4")
 					(unit 1)
 				)
 			)
@@ -19790,7 +19800,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d89e2af5-80c9-465e-9bc6-2e3777be48a2")
-		(property "Reference" "PA8_LED1"
+		(property "Reference" "LED_3"
 			(at 154.94 183.134 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19864,7 +19874,7 @@
 		(instances
 			(project "stm32F4 pcb"
 				(path "/974731d4-3415-4b62-a126-0ba66bf15524"
-					(reference "PA8_LED1")
+					(reference "LED_3")
 					(unit 1)
 				)
 			)
@@ -20052,7 +20062,7 @@
 		(dnp no)
 		(uuid "dff1c736-22ab-4764-a967-f6963c157222")
 		(property "Reference" "R15"
-			(at 208.788 159.766 0)
+			(at 211.582 154.686 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21007,7 +21017,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f56dae0d-b420-4c03-bfde-a86322b68339")
-		(property "Reference" "PWR_LED1"
+		(property "Reference" "LED_1"
 			(at 27.94 108.204 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21081,7 +21091,7 @@
 		(instances
 			(project "stm32F4 pcb"
 				(path "/974731d4-3415-4b62-a126-0ba66bf15524"
-					(reference "PWR_LED1")
+					(reference "LED_1")
 					(unit 1)
 				)
 			)

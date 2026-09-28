@@ -710,7 +710,7 @@
         "uuid": "974731d4-3415-4b62-a126-0ba66bf15524"
       }
     ],
-    "used_designators": "#FLG1-4,VBUS_LED1-3,R1-11,R16-18,PC9_LED1,U1-3,SW1-5,C1-18,Y1-2,#PWR1-33,#PWR35-36,#PWR46-50,D1-2,Re1,PA8_LED1,PWR_LED1,R_Ext1,J1,J4,J6",
+    "used_designators": "J1,J4,J6,R_Ext1,PWR_LED1,PA8_LED1,Re1,Y1-2,D1-2,#PWR1-33,#PWR35-36,#PWR46-50,C1-18,SW1-5,U1-3,PC9_LED1,R1-11,R16-18,VBUS_LED1-3,#FLG1-4",
     "variants": []
   },
   "sheets": [
