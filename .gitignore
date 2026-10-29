@@ -10,4 +10,10 @@ _autosave-*
 .history/*
 
 # Caches
+fp-info-cache.history/
+*.kicad_prl
+*-backups/
 fp-info-cache
+_autosave-*
+*.lck
+~*.lck
