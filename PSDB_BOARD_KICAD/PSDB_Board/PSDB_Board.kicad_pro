@@ -63,13 +63,19 @@
           "min_clearance": 0.5,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
-          "pad_connection": 1,
+          "pad_connection": 2,
           "remove_islands": 0,
           "thermal_relief_gap": 0.5,
-          "thermal_relief_spoke_width": 0.5
+          "thermal_relief_spoke_width": 2.0
         }
       },
-      "diff_pair_dimensions": [],
+      "diff_pair_dimensions": [
+        {
+          "gap": 0.0,
+          "via_gap": 0.0,
+          "width": 0.0
+        }
+      ],
       "drc_exclusions": [],
       "meta": {
         "version": 2
@@ -203,7 +209,14 @@
           "td_width_to_size_filter_ratio": 0.9
         }
       ],
-      "track_widths": [],
+      "track_widths": [
+        0.0,
+        0.254,
+        0.6,
+        1.0,
+        2.0,
+        5.0
+      ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
           "corner_radius_percentage": 80,
@@ -230,7 +243,16 @@
           "spacing": 0.6
         }
       },
-      "via_dimensions": [],
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        },
+        {
+          "diameter": 0.7,
+          "drill": 0.35
+        }
+      ],
       "zones_allow_external_fillets": false
     },
     "ipc2581": {
@@ -650,7 +672,7 @@
         "uuid": "c90cabe8-af14-4102-a12d-89f08c5441e0"
       }
     ],
-    "used_designators": "J1-51,R1-12,R15-19,#FLG1-8,D1,D3-9,#PWR1-127,#PWR132-137,#PWR145-154,K1,C1-5,Extra1,Daisy1,Microtek1,RL1-2,SW1-2,U1-4,W2,W7",
+    "used_designators": "Microtek1,W2,W7,Daisy1,SW1-2,U1-4,K1,C1-5,#PWR1-129,#PWR132-137,#PWR140-142,#PWR145-154,D1,D3-9,#FLG1-8,Extra1,R1-12,R15-19,RL1-2,J1-52",
     "variants": []
   },
   "sheets": [
