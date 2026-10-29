@@ -18,3 +18,4 @@ fp-info-cache
 _autosave-*
 *.lck
 ~*.lck
+.history/
