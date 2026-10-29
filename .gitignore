@@ -11,6 +11,7 @@ _autosave-*
 
 # Caches
 fp-info-cache.history/
+.DS_Store
 *.kicad_prl
 *-backups/
 fp-info-cache
