@@ -520,8 +520,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": {},
-    "netclass_assignments": {},
+    "net_colors": null,
+    "netclass_assignments": null,
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -665,7 +665,7 @@
         "uuid": "be7cbbda-ce1e-49c7-823f-2b341177db8f"
       }
     ],
-    "used_designators": "#FLG1-4,#PWR11-14,D1-2,J1,MotorOut1,MotordriverIN1,R1,SIGNAL_INPUT1,U1-2",
+    "used_designators": "C3-6,MOTOR_IN1,R1,R12-14,SW1,5V_pins2-3,J1,U1-2,D1-2,TO_MD1,#FLG1-4,SIGNAL_INPUT1-4,GPIO_EXPOSED1,#PWR11-14,#PWR25,#PWR30-40,ENCODERS1,CAN_ID1,MotordriverIN1,MotorOut1",
     "variants": []
   },
   "sheets": [
