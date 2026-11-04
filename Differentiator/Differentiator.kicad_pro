@@ -707,7 +707,7 @@
         "uuid": "be7cbbda-ce1e-49c7-823f-2b341177db8f"
       }
     ],
-    "used_designators": "MotorOut1,GPIO_EXPOSED1,#PWR11-14,#PWR25,#PWR30-40,CAN_ID1,MotordriverIN1,#FLG1-5,SIGNAL_INPUT1-4,TO_MD1,SW1,MOTOR_IN1,R1,R12-14,U1-2,D1-2,C3-6,J1,5V_pins2-3,ENCODERS1",
+    "used_designators": "PowerLevels1,D1-2,U1-2,R1,R12-14,MOTOR_IN1,ENCODERS1,5V_pins2-3,J1,C3-6,MotorOut1,CAN_ID1,MotordriverIN1,#PWR1-3,#PWR11-14,#PWR25,#PWR30-40,GPIO_EXPOSED1,#FLG1-5,SIGNAL_INPUT1-4,TO_MD1,SW1",
     "variants": []
   },
   "sheets": [
