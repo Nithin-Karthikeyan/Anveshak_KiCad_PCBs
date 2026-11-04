@@ -39,7 +39,7 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.35,
+          "drill": 0.2,
           "height": 0.5,
           "width": 0.5
         },
@@ -664,7 +664,7 @@
         "uuid": "22ffc6b2-66df-44cb-ba86-e00a9f2395c1"
       }
     ],
-    "used_designators": "NT1-4,DVDD1,H1-4,D1-9,nFault1,#PWR1-19,VREF1,SH1-2,GL1-2,AVDD1,VCP1,GH1-2,C1-13,GND1-2,GND_hook1-2,J1-4,Q1-8,R1-26,SNSOUT1,SW1-2,U1",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
