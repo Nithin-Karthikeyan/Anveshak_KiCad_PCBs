@@ -178,7 +178,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -190,7 +189,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -202,7 +200,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -542,8 +539,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": {},
-    "netclass_assignments": {},
+    "net_colors": null,
+    "netclass_assignments": null,
     "netclass_patterns": [
       {
         "netclass": "CAN_Bus",
@@ -696,7 +693,7 @@
         "uuid": "05a25149-2e39-4c99-b649-276f5052de6c"
       }
     ],
-    "used_designators": "#FLG1-2,#PWR7,120ohm_Resistor_Selector1,3v3_LED1,5V_LED1,CAN_Bus_Headers1,IC1,Input_Headers1,Pin_5_Cap1,Pin_5_Selector1,Resistor_Selector1,Term_Res1,VCC_Cap1,VCC_Selector1",
+    "used_designators": "Resistor_Selector1,Term_Res1,VCC_Selector1,#FLG1-2,CAN_Bus_Headers1,3v3_LED1,120ohm_Resistor_Selector1,IC1,#PWR7,Pin_5_Cap1,Input_Headers1,VCC_Cap1,5V_LED1,Pin_5_Selector1",
     "variants": []
   },
   "sheets": [
