@@ -172,7 +172,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -184,7 +183,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -196,7 +194,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -544,8 +541,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": {},
-    "netclass_assignments": {},
+    "net_colors": null,
+    "netclass_assignments": null,
     "netclass_patterns": [
       {
         "netclass": "Power",
@@ -660,12 +657,30 @@
           "label": "Datasheet",
           "name": "Datasheet",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Description",
+          "name": "Description",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Pins",
+          "name": "Sim.Pins",
+          "show": false
         }
       ],
       "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
-      "name": "Default Editing",
+      "name": "",
       "sort_asc": true,
       "sort_field": "Reference"
     },
@@ -710,7 +725,7 @@
         "uuid": "be7cbbda-ce1e-49c7-823f-2b341177db8f"
       }
     ],
-    "used_designators": "#FLG1-5,#PWR1-3,#PWR11-14,#PWR25,#PWR30-40,5V_pins2-3,C3-6,CAN_ID1,D1-2,ENCODERS1,GPIO_EXPOSED1,J1,MOTOR_IN1,MotorOut1,MotordriverIN1,PowerLevels1,R1,R12-14,SIGNAL_INPUT1-4,SW1,TO_MD1,U1-2",
+    "used_designators": "CAN_ID1,MotordriverIN1,MotorOut1,#FLG1-6,SIGNAL_INPUT1-4,TO_MD1,SW1,U1-2,D1-2,C3-6,PowerLevels1,3v3_LED1-3,ENCODERS1,#PWR1-3,#PWR11-14,#PWR25,#PWR30-42,GPIO_EXPOSED1,Signal_Input2,5V_pins2-3,J1,5V_LED1-2,MOTOR_IN1,R1,R12-16",
     "variants": []
   },
   "sheets": [
