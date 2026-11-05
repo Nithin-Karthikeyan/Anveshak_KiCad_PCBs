@@ -8273,7 +8273,7 @@
 				)
 			)
 		)
-		(property "Value" "1mohm"
+		(property "Value" "3mohm"
 			(at 195.834 154.686 90)
 			(show_name no)
 			(do_not_autoplace no)
