@@ -76,7 +76,16 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "silk_over_copper|170080000|446659000|49815a3c-b1d8-4950-b864-d8469b228b4c|72ffceed-d4f7-499c-b6c7-d2460bea9503",
+          ""
+        ],
+        [
+          "silk_over_copper|170080000|450088000|49815a3c-b1d8-4950-b864-d8469b228b4c|c1b3189e-812c-4bc7-a97b-ac49fd0a9624",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -672,7 +681,7 @@
         "uuid": "c90cabe8-af14-4102-a12d-89f08c5441e0"
       }
     ],
-    "used_designators": "Microtek1,W2,W7,Daisy1,U1-4,SW1-2,K1,C1-5,#PWR1-129,#PWR132-137,#PWR140-142,#PWR145-154,D1,D3-16,#FLG1-8,Extra1,R1-12,R15-19,RL1-2,J1-52",
+    "used_designators": "Microtek1,W2,W7,SW1-2,K1,U1-4,Daisy1,C1-5,#PWR1-129,#PWR132-137,#PWR140-142,#PWR145-154,D1,D3-16,#FLG1-8,Extra1,R1-12,R15-19,RL1-2,J1-52",
     "variants": []
   },
   "sheets": [
