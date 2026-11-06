@@ -78,6 +78,10 @@
       ],
       "drc_exclusions": [
         [
+          "courtyards_overlap|107482000|325167400|211a812a-9d8e-4d1d-84eb-8b1843f410a6|4c736ad0-8886-47d9-b522-ffd47fcdd5c5",
+          "No need to worry, one of the courtyard is for a verticle arrangement. suffecient Space will be provided."
+        ],
+        [
           "silk_over_copper|170080000|446659000|49815a3c-b1d8-4950-b864-d8469b228b4c|72ffceed-d4f7-499c-b6c7-d2460bea9503",
           ""
         ],
@@ -224,7 +228,8 @@
         0.6,
         1.0,
         2.0,
-        5.0
+        5.0,
+        6.0
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -681,7 +686,7 @@
         "uuid": "c90cabe8-af14-4102-a12d-89f08c5441e0"
       }
     ],
-    "used_designators": "Microtek1,W2,W7,SW1-2,K1,U1-4,Daisy1,C1-5,#PWR1-129,#PWR132-137,#PWR140-142,#PWR145-154,D1,D3-16,#FLG1-8,Extra1,R1-12,R15-19,RL1-2,J1-52",
+    "used_designators": "Microtek1,W2,W7,SW1-2,K1,U1-4,Daisy1,C1-5,#PWR1-129,#PWR132-137,#PWR140-142,#PWR145-154,D1,D3-16,#FLG1-8,Extra1,H1,R1-12,R15-19,RL1-2,J1-53",
     "variants": []
   },
   "sheets": [
