@@ -91,10 +91,10 @@
 		(filling no)
 		(grid_origin 112 73.5)
 		(pcbplotparams
-			(layerselection 0x00000000_00000000_55555555_5755f5ff)
+			(layerselection 0x00000000_00000000_55555555_575555ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
 			(disableapertmacros no)
-			(usegerberextensions no)
+			(usegerberextensions yes)
 			(usegerberattributes yes)
 			(usegerberadvancedattributes yes)
 			(creategerberjobfile yes)
@@ -122,9 +122,9 @@
 			(subtractmaskfromsilk no)
 			(outputformat 1)
 			(mirror no)
-			(drillshape 1)
+			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "")
+			(outputdirectory "gerbers/")
 		)
 	)
 	(footprint "Button_Switch_THT:SW_DIP_SPSTx08_Slide_9.78x22.5mm_W7.62mm_P2.54mm"
@@ -2180,15 +2180,15 @@
 			(uuid "2ea66284-5f35-456e-9570-8697753d0d76")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_JST.3dshapes/JST_VH_B4P-VH_1x04_P3.96mm_Vertical.step"
+		(model "${ANVESHAK_LIBRARY}/3dmodels/JST_VH.3dshapes/JST_VH_B4P-VH_1x04_P3.96mm_Vertical.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 6 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
@@ -3440,15 +3440,15 @@
 			(uuid "4acc2bce-be3c-41ec-a953-8cdd9352b1e5")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_JST.3dshapes/JST_VH_B4P-VH_1x04_P3.96mm_Vertical.step"
+		(model "${ANVESHAK_LIBRARY}/3dmodels/JST_VH.3dshapes/JST_VH_B4P-VH_1x04_P3.96mm_Vertical.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 6 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
@@ -6166,14 +6166,14 @@
 			)
 		)
 	)
-	(footprint "Library:CAN_Module"
+	(footprint "Anveshak_Footprints:CAN_Module"
 		(layer "F.Cu")
 		(uuid "da3a1b0c-9418-491c-99b2-34f18515b8a3")
 		(at 150.5 72.8625 180)
 		(descr "CAN module, 5-pin + 2-pin headers, plugs on top")
 		(tags "CAN module socket")
 		(property "Reference" "Trans1"
-			(at -1.1 -3.6375 0)
+			(at 0 -0.5 180)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "3b925e61-47ed-458e-9f81-07ad1fabd5f0")
@@ -6185,10 +6185,9 @@
 			)
 		)
 		(property "Value" "Conn_01x07_Socket"
-			(at 2.66 3.500001 180)
+			(at 0 1 180)
 			(unlocked yes)
 			(layer "F.Fab")
-			(hide yes)
 			(uuid "ae814411-8ae5-4207-92e6-a8bba41e980b")
 			(effects
 				(font
@@ -6210,7 +6209,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x07, script generated"
+		(property "Description" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6227,12 +6226,6 @@
 		(path "/f097480e-dd65-44f7-aa4a-6dbee751bf0f")
 		(sheetname "/")
 		(sheetfile "Differentiator.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4" "5" "6" "7")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -6245,6 +6238,18 @@
 			(fill no)
 			(layer "F.SilkS")
 			(uuid "eb70b9a3-9ab8-454a-ae6f-e8bb7ad60d65")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "7f024d88-9977-42e9-ae9b-0f4b6c040349")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
 		)
 		(pad "1" thru_hole rect
 			(at -11.5 -17.58)
@@ -6324,6 +6329,39 @@
 			(uuid "83ae2e7a-d0b1-4853-a4d8-dea667aa3fd5")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x05_P2.54mm_Vertical.step"
+			(offset
+				(xyz -11.5 17.5 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -0 -0 -0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x02_P2.54mm_Vertical.step"
+			(offset
+				(xyz 8.5 13.5 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -0 -0 -0)
+			)
+		)
+		(model "${ANVESHAK_LIBRARY}/3dmodels/Anveshak.3dshapes/CAN_Module.step"
+			(offset
+				(xyz -1 12.5 11)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -0 -0 -0)
+			)
+		)
 	)
 	(footprint "Library:ESP_32"
 		(layer "F.Cu")
@@ -7469,6 +7507,39 @@
 			(uuid "7fffdba7-1a93-441d-ad87-2a0b8864bf50")
 		)
 		(embedded_fonts no)
+		(model "${ANVESHAK_LIBRARY}/3dmodels/ESP.3dshapes/ESP32-DEVKITC--3DModel-STEP-740395.STEP"
+			(offset
+				(xyz -0.5 28 8.5)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 -0 -0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x19_P2.54mm_Vertical.step"
+			(offset
+				(xyz -13 51 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -0 -0 -0)
+			)
+		)
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x19_P2.54mm_Vertical.step"
+			(offset
+				(xyz 12 51 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -0 -0 -0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")

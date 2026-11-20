@@ -12701,7 +12701,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Library:CAN_Module"
+		(property "Footprint" "Anveshak_Footprints:CAN_Module"
 			(at 35.56 38.1 0)
 			(hide yes)
 			(show_name no)
