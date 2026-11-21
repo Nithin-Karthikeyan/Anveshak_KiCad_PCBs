@@ -1,0 +1,29 @@
+Sr No,Designator,Quantity,Value,Description,Footprint,Manufacturer,Manufacturer Part Number,Notes
+1,"A1,A2,A3,A4,A5,A6,A7,AB1,AB2,Daisy1,Extra1,Microtek1,Microtek2,W1,W2,W3,W4,W5,W6,WB1,WB2,WB3,WB4,WB5,WB6,J12,J14,J16,J18,J19,J20,J22,J23,J24,J25,J26,J37,J38,J52",39,XT60 female,"XT60 female PCB connector, vertical",AMASS_XT60-F_1x02_P7.20mm_Vertical,AMASS,XT60PW-F,
+2,"J13,J15,J17,J29,J30",5,XT60 male,"XT60 male PCB connector, vertical",AMASS_XT60-M_1x02_P7.20mm_Vertical,AMASS,XT60PW-M,
+3,"ARCH_IN1,MOTOR_IN1",2,XT90 male,XT90 PCB connector,xt90 (custom),AMASS,XT90PW-M,
+4,"J31,J32",2,MAXI fuse holder,"MAXI blade fuse holder, PCB mount",Fuseholder_Keystone_3555-2,Keystone,3555-2,
+5,RL2,1,Relay 12V 80A,"Automotive relay, 12V coil, 1NO",RelayERC_12x4 (custom),LANBOO,JD1912 80A,Customer supplied
+6,Q1,1,N-MOSFET 40V,"N-ch MOSFET 40V 90A, 3.6 mOhm",TO-252-2 (DPAK),Infineon,IPD036N04L G,
+7,"C1,C2,C3,C4,C5,C6,C7,C8",8,100nF,MLCC 100nF 50V X7R,0603,Samsung,CL10B104KB8NNNC,
+8,"D1,D2,D10,D11,D12,D13,D14,D15,D16",9,10V Zener,Zener diode 10V 1W,DO-35 THT,Vishay,1N4740A,
+9,"D3,D4",2,1N4007,Rectifier diode 1000V 1A,DO-41 THT,onsemi,1N4007G,
+10,"D5,D6,D7,D8,D9",5,LED,LED green 1206,1206,Everlight,19-217/GHC-YR1S2/3T,
+11,"R1,R2,R16,R20,R21",5,4.7k,Resistor 4.7k 1% 0.1W,0603,Yageo,RC0603FR-074K7L,
+12,R3,1,11k,Resistor 11k 1% 0.1W,0603,Yageo,RC0603FR-0711KL,
+13,"R4,R8,R12,R29",4,100k,Resistor 100k 1% 0.1W,0603,Yageo,RC0603FR-07100KL,
+14,"R5,R11",2,22k,Resistor 22k 1% 0.1W,0603,Yageo,RC0603FR-0722KL,
+15,R6,1,47k,Resistor 47k 1% 0.1W,0603,Yageo,RC0603FR-0747KL,
+16,"R7,R9,R10,R15,R19,R22,R23,R24,R25,R26,R27",11,10k,Resistor 10k 1% 0.1W,0603,Yageo,RC0603FR-0710KL,R22-R27 value TBD
+17,"R17,R18",2,1k,Resistor 1k 1% 0.1W,0603,Yageo,RC0603FR-071KL,
+18,"J1,J2",2,1x10 socket,Female header 1x10 2.54mm,PinSocket_1x10_P2.54mm,Generic,1x10 2.54 female,
+19,"J3,J5,J7",3,1x05 socket,Female header 1x05 2.54mm,PinSocket_1x05_P2.54mm,Generic,1x05 2.54 female,
+20,"J4,J6,J8",3,1x02 socket,Female header 1x02 2.54mm,PinSocket_1x02_P2.54mm,Generic,1x02 2.54 female,
+21,"J9,J10,J11,J28",4,JST XH 3p,"JST XH 3-pin header, vertical",JST_XH_B3B-XH-A,JST,B3B-XH-A(LF)(SN),
+22,"J33,J34,J35",3,JST XH 4p,"JST XH 4-pin header, vertical",JST_XH_B4B-XH-A,JST,B4B-XH-A(LF)(SN),
+23,J46,1,JST XH 5p,"JST XH 5-pin header, vertical",JST_XH_B5B-XH-A,JST,B5B-XH-A(LF)(SN),
+24,J36,1,JST XH 8p,"JST XH 8-pin header, vertical",JST_XH_B8B-XH-A,JST,B8B-XH-A(LF)(SN),
+25,"J40,J41,J42,J43,J44,J45,J47,J48,J49,J50,J51",11,JST XH 2p,"JST XH 2-pin header, vertical",JST_XH_B2B-XH-A,JST,B2B-XH-A(LF)(SN),
+26,"J21,J27,J39",3,JST VH 4p,"JST VH 4-pin header, vertical",JST_VH_B4P-VH,JST,B4P-VH(LF)(SN),
+27,U1,1,ESP32-S3-DevKitC,ESP32-S3 DevKitC module,ESP32-S3-DevKitC,Espressif,ESP32-S3-DevKitC-1,Customer supplied
+28,U2,1,XL4015 module,XL4015 5A buck module,XL4015_Module (custom),Generic,XL4015 module,Customer supplied
