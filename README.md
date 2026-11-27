@@ -76,3 +76,10 @@ CAN_Module/
 ├── CAN_Module.kicad_pcb
 ├── fabrication outputs/      # Gerbers, drill files, ODB++, BOM, pick-and-place
 └── SIwave/                   # SIwave analysis, impedance, & simulation outputs
+```
+
+## License
+
+This hardware design is licensed under the [CERN Open Hardware Licence Version 2 - Strongly Reciprocal (CERN-OHL-S v2)](LICENSE).
+
+Any modifications, adaptations, or derivative works must also be released under the CERN-OHL-S v2 license. Attribution to **Team Anveshak, IIT Madras**—along with a link to this repository—must be clearly retained in all documentation and visibly marked on derivative PCBs (via silkscreen text or graphics) and physical hardware assemblies.
