@@ -1,0 +1,22 @@
+name: Sync Upstream
+on:
+  schedule:
+    - cron: '0 0 * * *' # Runs daily at midnight UTC (5:30 AM IST)
+  workflow_dispatch:     # Adds a manual "Run workflow" button in the Actions tab
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.UPSTREAM_TOKEN }}
+          fetch-depth: 0
+      - name: Sync with upstream
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git remote add upstream https://${{ secrets.UPSTREAM_TOKEN }}@github.com/TeamAnveshak/Anveshak-Kicad-PCBs.git
+          git fetch upstream
+          git merge upstream/main --no-edit
+          git push origin main
