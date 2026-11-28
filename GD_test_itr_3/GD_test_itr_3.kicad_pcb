@@ -17398,32 +17398,6 @@
 		(layer "Edge.Cuts")
 		(uuid "a8c1954e-4751-4eb3-843b-5a8961b925b1")
 	)
-	(gr_text "Designed By"
-		(at 105.5 89.38 90)
-		(layer "F.SilkS")
-		(uuid "219fe312-567e-483f-a522-2b1502ba8b22")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.25)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-	)
-	(gr_text "Mohammad Rafee N\n"
-		(at 107.76 91.92 90)
-		(layer "F.SilkS")
-		(uuid "84f34694-2dbc-40e3-91c5-7cf1f1de83f9")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.25)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-	)
 	(segment
 		(start 136.505 89.04)
 		(end 136.45 89.095)
