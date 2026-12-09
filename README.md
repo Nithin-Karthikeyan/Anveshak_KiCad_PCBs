@@ -1,78 +1,70 @@
 # Team Anveshak PCB Repository
 
-Centralized repository for all KiCad PCB schematics, board layouts, simulation data, and manufacturing outputs.
+Centralized repository for all Team Anveshak KiCad PCB schematics, board layouts, fabrication outputs, and simulation data.
 
-## Setup & Project Creation (Linux CLI)
-
-Git tracks files based on the branch checked out locally on disk. KiCad directly reads/writes local files, so creating a branch via Git automatically scopes your KiCad files to that branch.
-
-### 1. Clone & Switch Branch
-
-```bash
-# Clone the repository (if not already cloned)
-git clone <repo-url>
-cd <repo-folder>
-
-# Ensure main is clean and up to date
-git switch main
-git pull origin main
-
-# Create and switch to your PCB project branch
-git switch -c <branch-name>
-```
-
-### 2. Create Project Directory
-
-```bash
-# Create and enter your PCB folder
-mkdir -p <project-name>
-cd <project-name>
-```
-
-### 3. Initialize KiCad Files
-
-Generate the base project files directly:
-
-```bash
-touch <project-name>.kicad_pro <project-name>.kicad_sch <project-name>.kicad_pcb
-```
-
-Alternatively, open KiCad from the CLI:
-
-```bash
-kicad & # Ampersand opens kicad process in terminal's background
-```
-Go to **File -> New Project**, browse to `<repo-folder>/<project-name>/`, and save.
-
-### 4. Commit and Push
-
-```bash
-# Return to the repo root
-git status
-git add <project-name>
-git commit -m "feat(<subsystem>): initialize <project-name> KiCad project"
-git push -u origin <branch-name>
-```
+> **Shared Libraries:** All custom symbols, footprints, and 3D models live in [`Anveshak-Kicad-Libraries`](https://github.com/TeamAnveshak/Anveshak-Kicad-Libraries). **Do not** store `.kicad_sym`, `.kicad_mod`, `.step`/`.stp`, `fp-lib-table`, or `sym-lib-table` files inside PCB project folders.
 
 ---
 
-## Workflow Guidelines
+## Repository Contents
 
-* **One Branch per Board:** Never commit directly to `main`. Create an isolated PCB branch for each specific PCB project (e.g., `PCB/can-module`, `PCB/Lunabotics-26-PDB`). For features in the same PCB, if needed create a new branch like so `feature/can-module/sn65`. A feature could be anything from adding new components to improving routing or adding silkscreen.
-* **Root Project Folders:** Place every board project directly in the repository root folder.
-* **Organized Subfolders:** Keep all manufacturing outputs and simulation files strictly inside dedicated subfolders within the project folder.
-* **Pull Requests:** Merge into `main` only after design rule checks (DRC), peer review, and revision sign-off.
+| Project Folder | Description |
+|---|---|
+| `CAN_Module/` | CAN transceiver plug-in module |
+| `Differentiator/` | ESP32-based differentiator / integration board |
+| `GD_test_itr_3/` | Gate driver test board (iteration 3) |
+| `PSDB_Board/` | Power Supply & Distribution Board |
+| `STM32DevBoard/` | STM32F4 development board |
 
-
+---
 
 ## Standard Project Directory Structure
 
-Every PCB project must adhere to this folder layout (example shown for `CAN_Module`):
+Every PCB project must live **directly at the repository root** (no nested wrapper folders like `Board/Board/`) with **no spaces** in folder or file names, and matching project filenames (`<Project_Name>.kicad_{pro,sch,pcb}`):
 
 ```text
-CAN_Module/
-├── CAN_Module.kicad_pro
-├── CAN_Module.kicad_sch
-├── CAN_Module.kicad_pcb
-├── fabrication outputs/      # Gerbers, drill files, ODB++, BOM, pick-and-place
-└── SIwave/                   # SIwave analysis, impedance, & simulation outputs
+<Project_Name>/
+├── <Project_Name>.kicad_pro
+├── <Project_Name>.kicad_sch
+├── <Project_Name>.kicad_pcb
+├── <Project_Name>.kicad_dru     # Optional custom design rules
+├── fabrication_outputs/
+│   ├── gerbers/                 # Gerbers (.gtl, .gbl, ...), drill files (.drl), .gbrjob, gerber zip
+│   └── bom/                     # BOM CSV, interactive BOM (ibom.html), pick-and-place CSV
+├── assets/                      # Optional silkscreen logos or reference images
+└── SIwave/                      # Optional SIwave / simulation outputs
+```
+
+### Rules
+- **One Branch per Board / Task:** Never commit directly to `main`. Use branches like `PCB/<board-name>`, `feature/<board>/<change>`, or `chore/<task>`.
+- **No Local Libraries:** Add custom parts to `Anveshak-Kicad-Libraries` using `<COMPNAME>_sch`, `<COMPNAME>_pcb`, and `<COMPNAME>_3d`, then reference them via `Anveshak_Symbols` and `Anveshak_Footprints`.
+- **No Backups or Temp Files:** Never commit `*-backups/`, `_restore_backup_*/`, `*.kicad_prl`, `*.lck`, `.xdp-*`, or `.DS_Store` (these are ignored in `.gitignore`).
+- **Pull Requests:** Merge into `main` only after ERC/DRC passes and peer review.
+
+---
+
+## Setup & Project Creation (Linux CLI)
+
+### 1. Clone & Switch Branch
+```bash
+git clone git@github.com:TeamAnveshak/Anveshak-Kicad-PCBs.git
+cd Anveshak-Kicad-PCBs
+
+git switch main
+git pull origin main
+git switch -c PCB/<project-name>
+```
+
+### 2. Create Project Directory
+```bash
+mkdir -p <Project_Name>/fabrication_outputs/gerbers <Project_Name>/fabrication_outputs/bom
+```
+Open KiCad, go to **File → New Project**, and save inside `<repo-root>/<Project_Name>/<Project_Name>.kicad_pro`.
+
+### 3. Commit & Push
+```bash
+git status
+git add <Project_Name>
+git commit -m "feat(<subsystem>): initialize <Project_Name> KiCad project"
+git push -u origin PCB/<project-name>
+```
