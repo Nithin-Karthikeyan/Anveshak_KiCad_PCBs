@@ -9,7 +9,7 @@
   },
   "GeneralSpecs": {
     "ProjectId": {
-      "Name": "Differentiator",
+      "Name": "Integrator",
       "GUID": "44696666-6572-4656-9e74-6961746f722e",
       "Revision": "rev?"
     },
@@ -34,37 +34,37 @@
   ],
   "FilesAttributes": [
     {
-      "Path": "Differentiator-F_Cu.gtl",
+      "Path": "Integrator-F_Cu.gtl",
       "FileFunction": "Copper,L1,Top",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "Differentiator-B_Cu.gbl",
+      "Path": "Integrator-B_Cu.gbl",
       "FileFunction": "Copper,L2,Bot",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "Differentiator-F_Silkscreen.gto",
+      "Path": "Integrator-F_Silkscreen.gto",
       "FileFunction": "Legend,Top",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "Differentiator-B_Silkscreen.gbo",
+      "Path": "Integrator-B_Silkscreen.gbo",
       "FileFunction": "Legend,Bot",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "Differentiator-F_Mask.gts",
+      "Path": "Integrator-F_Mask.gts",
       "FileFunction": "SolderMask,Top",
       "FilePolarity": "Negative"
     },
     {
-      "Path": "Differentiator-B_Mask.gbs",
+      "Path": "Integrator-B_Mask.gbs",
       "FileFunction": "SolderMask,Bot",
       "FilePolarity": "Negative"
     },
     {
-      "Path": "Differentiator-Edge_Cuts.gm1",
+      "Path": "Integrator-Edge_Cuts.gm1",
       "FileFunction": "Profile",
       "FilePolarity": "Positive"
     }

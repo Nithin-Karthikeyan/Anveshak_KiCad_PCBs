@@ -6196,7 +6196,7 @@
 			(uuid "41fe3bc4-888f-46c3-9df5-0965867035e8")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "#PWR026")
 					(unit 1)
@@ -6274,7 +6274,7 @@
 			(uuid "b7b992fa-bc06-4c52-81fe-1534018f54f7")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "#PWR05")
 					(unit 1)
@@ -6362,7 +6362,7 @@
 			(uuid "5d826626-fb3a-4c26-8809-cd4933ca71e6")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "RGB2")
 					(unit 1)
@@ -6440,7 +6440,7 @@
 			(uuid "d88313b6-b98e-4236-bade-5b64c0145d92")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "#PWR031")
 					(unit 1)
@@ -6518,7 +6518,7 @@
 			(uuid "09a5a6ff-dbc2-4524-8108-24e7ee4498ec")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "#PWR037")
 					(unit 1)
@@ -6606,7 +6606,7 @@
 			(uuid "3873bcd9-bf54-482a-b358-09e8abc1c7c2")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "Signal_Input1")
 					(unit 1)
@@ -6688,7 +6688,7 @@
 			(uuid "2f583f90-87e4-4a84-9289-438f4e616d97")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "R10")
 					(unit 1)
@@ -6767,7 +6767,7 @@
 			(uuid "d67129d8-7e9d-4809-8bf4-95c6ad90452c")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "#PWR011")
 					(unit 1)
@@ -6855,7 +6855,7 @@
 			(uuid "79d40f4a-3a59-44bc-b79a-13758fc676dc")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "RGB1")
 					(unit 1)
@@ -6933,7 +6933,7 @@
 			(uuid "55c3c7a1-8350-4d09-ab0c-1512609a217f")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "#PWR039")
 					(unit 1)
@@ -7011,7 +7011,7 @@
 			(uuid "bc7d8cd5-9c07-4a3f-acf7-32dee5829243")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "#PWR04")
 					(unit 1)
@@ -7089,7 +7089,7 @@
 			(uuid "a033e270-0b65-448a-a274-9436122311fe")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "#PWR040")
 					(unit 1)
@@ -7169,7 +7169,7 @@
 			(uuid "039b0752-eb57-45c2-a092-d9d20c14a052")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "R13")
 					(unit 1)
@@ -7247,7 +7247,7 @@
 			(uuid "6070c271-78f9-49f8-ad32-6b7a67156d70")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "#PWR015")
 					(unit 1)
@@ -7326,7 +7326,7 @@
 			(uuid "1356ba38-b685-4184-abbc-903d0168d0a4")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "#FLG04")
 					(unit 1)
@@ -7406,7 +7406,7 @@
 			(uuid "0417facb-6c63-41fd-8004-17ea4a1f6683")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "R14")
 					(unit 1)
@@ -7484,7 +7484,7 @@
 			(uuid "005ea0dd-e9be-46d0-ad73-8757d82a1528")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "#PWR020")
 					(unit 1)
@@ -7562,7 +7562,7 @@
 			(uuid "39ca5fff-a0de-402b-85f0-0b19c10e33ae")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "#PWR033")
 					(unit 1)
@@ -7639,7 +7639,7 @@
 			(uuid "12c180eb-3d53-4b5b-a03b-a9dc1089947b")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "#PWR028")
 					(unit 1)
@@ -7731,7 +7731,7 @@
 			(uuid "62c9e8ec-936d-4cd0-b0ba-078dbfba5191")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "PWMled1")
 					(unit 1)
@@ -7809,7 +7809,7 @@
 			(uuid "a16b5f32-ab9d-45c0-adb8-25dff49a3606")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "#PWR021")
 					(unit 1)
@@ -7891,7 +7891,7 @@
 			(uuid "fffb90fd-18a3-47e4-8061-a7003c78abbe")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "C2")
 					(unit 1)
@@ -7969,7 +7969,7 @@
 			(uuid "d1228b6c-a2a9-4b07-be14-e9da920577dd")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "#PWR032")
 					(unit 1)
@@ -8051,7 +8051,7 @@
 			(uuid "64c61ada-55a3-4d83-ae83-1d750755316b")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "R5")
 					(unit 1)
@@ -8130,7 +8130,7 @@
 			(uuid "266b7071-b435-4814-a8de-ac023bda9827")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "#PWR012")
 					(unit 1)
@@ -8208,7 +8208,7 @@
 			(uuid "5d637e18-92ad-47a9-9695-dcf37d716a5a")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "#PWR03")
 					(unit 1)
@@ -8290,7 +8290,7 @@
 			(uuid "3b8128b6-2404-4afc-9049-4c4852cfa2e7")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "R3")
 					(unit 1)
@@ -8369,7 +8369,7 @@
 			(uuid "78972608-1231-4500-9d61-7ec8a273a62d")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "#FLG05")
 					(unit 1)
@@ -8455,7 +8455,7 @@
 			(uuid "60b9ecd0-ac1b-48d7-8596-84c7c4d37bd8")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "ENCODERS1")
 					(unit 1)
@@ -8534,7 +8534,7 @@
 			(uuid "896d97c6-ce05-4f05-b271-6c27ab312fa5")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "#PWR07")
 					(unit 1)
@@ -8612,7 +8612,7 @@
 			(uuid "38db9094-a7fa-4b89-8298-6640b96dc47e")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "#PWR034")
 					(unit 1)
@@ -8691,7 +8691,7 @@
 			(uuid "b58f54fb-1928-4123-9377-a03ac1824da6")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "#FLG03")
 					(unit 1)
@@ -8813,7 +8813,7 @@
 			(uuid "79f4d988-3252-42b2-a60c-30c8705d896b")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "SW1")
 					(unit 1)
@@ -8892,7 +8892,7 @@
 			(uuid "a5893544-9014-4b44-8cf7-37227c554e63")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "#PWR041")
 					(unit 1)
@@ -8970,7 +8970,7 @@
 			(uuid "8aa8048c-a70a-463c-87cf-eaee3135df80")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "#PWR018")
 					(unit 1)
@@ -9052,7 +9052,7 @@
 			(uuid "6dcd1789-2f33-45b6-912f-e318e5eb43ec")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "C5")
 					(unit 1)
@@ -9131,7 +9131,7 @@
 			(uuid "991c92f7-62a5-422d-b679-cdb6705c848c")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "#PWR010")
 					(unit 1)
@@ -9223,7 +9223,7 @@
 			(uuid "47ec2dc9-1dde-47cf-9293-e790b5bb4fc9")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "DIRled1")
 					(unit 1)
@@ -9302,7 +9302,7 @@
 			(uuid "144c5ea8-2eee-4d3d-b247-e9a96fba76d9")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "#PWR09")
 					(unit 1)
@@ -9380,7 +9380,7 @@
 			(uuid "5b1587fe-bf2d-441e-aaec-a55eafbee3ee")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "#PWR036")
 					(unit 1)
@@ -9462,7 +9462,7 @@
 			(uuid "8f142fb0-0e85-42c5-8ef8-6d17fa9edbc8")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "R12")
 					(unit 1)
@@ -9540,7 +9540,7 @@
 			(uuid "874dcce2-ea06-4c4b-afc2-e38eef787f5a")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "#PWR019")
 					(unit 1)
@@ -9626,7 +9626,7 @@
 			(uuid "0ca4c4c1-8dfe-41f4-bfc1-3ef3e3d57d2d")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "GPIO_EXPOSED1")
 					(unit 1)
@@ -9714,7 +9714,7 @@
 			(uuid "1c431751-c1ee-4e53-8af4-6da4d4fa47c5")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "Signal_Output1")
 					(unit 1)
@@ -9904,7 +9904,7 @@
 			(uuid "7c98244d-3880-4501-9315-6744b47f41ca")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "U1")
 					(unit 1)
@@ -9983,7 +9983,7 @@
 			(uuid "b9f1e3a8-f61d-47b1-af3c-c2fa2349465e")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "R9")
 					(unit 1)
@@ -10062,7 +10062,7 @@
 			(uuid "b0c749cc-58ae-43da-bd5b-4e2e228280f5")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "#PWR024")
 					(unit 1)
@@ -10151,7 +10151,7 @@
 			(uuid "25288ee2-f30a-4212-a6a8-cfc20f44ba9c")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "MotorOut1")
 					(unit 1)
@@ -10233,7 +10233,7 @@
 			(uuid "56009159-abf7-4d86-b56d-f0de0f7a1020")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "R4")
 					(unit 1)
@@ -10311,7 +10311,7 @@
 			(uuid "36cbb2b5-56a6-4cae-9ea5-3b0a12b14c14")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "#PWR029")
 					(unit 1)
@@ -10390,7 +10390,7 @@
 			(uuid "17da1c90-4b85-4f6b-91fe-e1d3041640b4")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "R8")
 					(unit 1)
@@ -10470,7 +10470,7 @@
 			(uuid "1e35831b-dff2-463e-bb5c-a5cb143fa8e8")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "R16")
 					(unit 1)
@@ -10552,7 +10552,7 @@
 			(uuid "d500f307-aab1-4c74-90f0-bc42b5b99175")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "R6")
 					(unit 1)
@@ -10641,7 +10641,7 @@
 			(uuid "8b84698f-4e84-45e8-b2ed-adb74c8160ac")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "U2")
 					(unit 1)
@@ -10723,7 +10723,7 @@
 			(uuid "39bed6a3-8ec7-4549-86d0-1d68e8740a87")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "C4")
 					(unit 1)
@@ -10805,7 +10805,7 @@
 			(uuid "dce7b656-dea2-4460-9ee3-1afce2c3cc6f")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "C6")
 					(unit 1)
@@ -10886,7 +10886,7 @@
 			(uuid "5141e099-f2a5-4994-bc75-bb7e6a8a796a")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "R11")
 					(unit 1)
@@ -10965,7 +10965,7 @@
 			(uuid "5deb6a0d-22dd-46a2-9194-140bb483f1d0")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "#PWR023")
 					(unit 1)
@@ -11043,7 +11043,7 @@
 			(uuid "1ea2bd9d-bd7c-4ad8-a506-55569a2734b0")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "#PWR035")
 					(unit 1)
@@ -11120,7 +11120,7 @@
 			(uuid "d5a8ad47-b897-4636-810a-4fc1ac78e0f4")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "#PWR014")
 					(unit 1)
@@ -11199,7 +11199,7 @@
 			(uuid "366bdb14-5f69-42e3-9865-68b8535a0341")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "#FLG06")
 					(unit 1)
@@ -11281,7 +11281,7 @@
 			(uuid "29eca626-2dc9-4290-a919-f9addb7fba1b")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "C3")
 					(unit 1)
@@ -11359,7 +11359,7 @@
 			(uuid "c8338ea5-bb84-4000-9c2c-d4e76ae437e4")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "#PWR022")
 					(unit 1)
@@ -11438,7 +11438,7 @@
 			(uuid "881dd4de-daae-4f9b-bcf8-34c9a4aad036")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "#PWR013")
 					(unit 1)
@@ -11529,7 +11529,7 @@
 			(uuid "8a33ec67-95bb-4366-acdc-a36389b1a660")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "3v3_LED1")
 					(unit 1)
@@ -11614,7 +11614,7 @@
 			(uuid "d137e4a1-19bb-4904-8bef-0ae7b7bd988e")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "PowerLevels1")
 					(unit 1)
@@ -11696,7 +11696,7 @@
 			(uuid "8e4fe33e-d4c1-438c-80fb-f477dc2b0bd5")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "R7")
 					(unit 1)
@@ -11778,7 +11778,7 @@
 			(uuid "9dd94f18-f52a-4343-882f-1332aef9a994")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "C1")
 					(unit 1)
@@ -11856,7 +11856,7 @@
 			(uuid "d46b375c-24e1-4fd3-bf99-6bc70572ed58")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "#PWR017")
 					(unit 1)
@@ -11935,7 +11935,7 @@
 			(uuid "6dba12ba-61d6-47cc-b78d-488043d771e2")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "#PWR01")
 					(unit 1)
@@ -12017,7 +12017,7 @@
 			(uuid "0bcd04cf-8471-4be4-948d-9a3ddee20042")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "R2")
 					(unit 1)
@@ -12096,7 +12096,7 @@
 			(uuid "6e975d9b-38f5-4091-9a41-d987f187b746")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "#PWR025")
 					(unit 1)
@@ -12176,7 +12176,7 @@
 			(uuid "12d65488-f392-47b4-8227-67e912d61499")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "R1")
 					(unit 1)
@@ -12265,7 +12265,7 @@
 			(uuid "e0ae01ce-8684-4ad0-bfd0-3e002d23ec87")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "MotordriverIN1")
 					(unit 1)
@@ -12345,7 +12345,7 @@
 			(uuid "f4a40bcb-1aca-4f04-a7cc-2e4d185a8d06")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "R15")
 					(unit 1)
@@ -12424,7 +12424,7 @@
 			(uuid "59eb8826-d9d0-4475-87d5-f8773de66a36")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "#PWR06")
 					(unit 1)
@@ -12502,7 +12502,7 @@
 			(uuid "f0a4442c-2d86-4df0-928b-c1a10977f8b6")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "#PWR027")
 					(unit 1)
@@ -12580,7 +12580,7 @@
 			(uuid "8a41afce-8efa-43c6-addd-3455089197de")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "#PWR038")
 					(unit 1)
@@ -12659,7 +12659,7 @@
 			(uuid "16ea89cf-9317-489b-927a-8eab6c1cb29e")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "#PWR02")
 					(unit 1)
@@ -12756,7 +12756,7 @@
 			(uuid "7cc50d79-bdeb-4947-8f40-e29188fbb0f3")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "Trans1")
 					(unit 1)
@@ -12835,7 +12835,7 @@
 			(uuid "6218dddf-f313-4344-b16f-a6d5b0150080")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "#PWR042")
 					(unit 1)
@@ -12926,7 +12926,7 @@
 			(uuid "bbf2b7c9-6e99-4905-86c7-f47179ff2fd4")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "5V_LED1")
 					(unit 1)
@@ -13005,7 +13005,7 @@
 			(uuid "5cf2efdb-b1ab-4941-8672-a6bc543782c2")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "#PWR08")
 					(unit 1)
@@ -13083,7 +13083,7 @@
 			(uuid "e5fa910e-c034-483b-b2a2-3fa96ab09ed1")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "#PWR030")
 					(unit 1)
@@ -13162,7 +13162,7 @@
 			(uuid "b22af5e6-f2c4-4bbb-a582-7476ba8e88dd")
 		)
 		(instances
-			(project "Differentiator"
+			(project "Integrator"
 				(path "/be7cbbda-ce1e-49c7-823f-2b341177db8f"
 					(reference "#PWR016")
 					(unit 1)

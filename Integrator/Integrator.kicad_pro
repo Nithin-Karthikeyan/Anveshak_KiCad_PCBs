@@ -489,7 +489,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "Differentiator.kicad_pro",
+    "filename": "Integrator.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -720,8 +720,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "Differentiator.kicad_sch",
-        "name": "Differentiator",
+        "filename": "Integrator.kicad_sch",
+        "name": "Integrator",
         "uuid": "be7cbbda-ce1e-49c7-823f-2b341177db8f"
       }
     ],
@@ -731,7 +731,7 @@
   "sheets": [
     [
       "be7cbbda-ce1e-49c7-823f-2b341177db8f",
-      "Differentiator"
+      "Integrator"
     ]
   ],
   "text_variables": {},

@@ -193,7 +193,7 @@
 		(property ki_fp_filters "SW?DIP?x8*")
 		(path "/6334fcf8-1ed6-4ce9-bc06-924a3a5e1d81")
 		(sheetname "/")
-		(sheetfile "Differentiator.kicad_sch")
+		(sheetfile "Integrator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1083,7 +1083,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/523d9b34-7f10-4c50-9be1-dfa29e7816ba")
 		(sheetname "/")
-		(sheetfile "Differentiator.kicad_sch")
+		(sheetfile "Integrator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1329,7 +1329,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/5da3d1e1-932e-4d3c-a173-53f646ad00fc")
 		(sheetname "/")
-		(sheetfile "Differentiator.kicad_sch")
+		(sheetfile "Integrator.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1633,7 +1633,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/96fa765a-c592-405a-bfed-55db4eed39ae")
 		(sheetname "/")
-		(sheetfile "Differentiator.kicad_sch")
+		(sheetfile "Integrator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1943,7 +1943,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/11e65860-f481-41e6-95a3-7ebbb2560c6a")
 		(sheetname "/")
-		(sheetfile "Differentiator.kicad_sch")
+		(sheetfile "Integrator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2258,7 +2258,7 @@
 		(property ki_fp_filters "SOT* SG-*")
 		(path "/a5c76176-7453-40d3-8930-62bbd16dcd4d")
 		(sheetname "/")
-		(sheetfile "Differentiator.kicad_sch")
+		(sheetfile "Integrator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2647,7 +2647,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/c4865879-ddc7-42f1-b5c0-2958ebda903c")
 		(sheetname "/")
-		(sheetfile "Differentiator.kicad_sch")
+		(sheetfile "Integrator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2881,7 +2881,7 @@
 		(property ki_fp_filters "LED*WS2812*PLCC*5.0x5.0mm*P3.2mm*")
 		(path "/0b51b74d-8f6e-44d7-b23c-e06ecec1be5c")
 		(sheetname "/")
-		(sheetfile "Differentiator.kicad_sch")
+		(sheetfile "Integrator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3192,7 +3192,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/84d4fdec-7b9e-4ace-8990-dfb1acfa92b3")
 		(sheetname "/")
-		(sheetfile "Differentiator.kicad_sch")
+		(sheetfile "Integrator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3616,7 +3616,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/a4cff721-9acf-4b65-bc5e-8bd21172ee19")
 		(sheetname "/")
-		(sheetfile "Differentiator.kicad_sch")
+		(sheetfile "Integrator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3862,7 +3862,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/81d03ee9-31d9-4235-a79b-6bd5dd1c69e5")
 		(sheetname "/")
-		(sheetfile "Differentiator.kicad_sch")
+		(sheetfile "Integrator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4115,7 +4115,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/2a1c83de-86f7-4182-8375-9b5fe005f59f")
 		(sheetname "/")
-		(sheetfile "Differentiator.kicad_sch")
+		(sheetfile "Integrator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4287,7 +4287,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/76c44b71-96e9-4450-a0ef-df2b302d1779")
 		(sheetname "/")
-		(sheetfile "Differentiator.kicad_sch")
+		(sheetfile "Integrator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4497,7 +4497,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/d4bf870a-9ec8-414e-96f3-c1744671049f")
 		(sheetname "/")
-		(sheetfile "Differentiator.kicad_sch")
+		(sheetfile "Integrator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4645,7 +4645,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/adfd6b0d-3943-490e-b198-281b6d165645")
 		(sheetname "/")
-		(sheetfile "Differentiator.kicad_sch")
+		(sheetfile "Integrator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4793,7 +4793,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/c61861a4-df4e-4c02-80d5-11765c9775d7")
 		(sheetname "/")
-		(sheetfile "Differentiator.kicad_sch")
+		(sheetfile "Integrator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5031,7 +5031,7 @@
 		(property ki_fp_filters "LED*WS2812*PLCC*5.0x5.0mm*P3.2mm*")
 		(path "/1c206fd4-d64c-406e-8ef6-c72168cfea07")
 		(sheetname "/")
-		(sheetfile "Differentiator.kicad_sch")
+		(sheetfile "Integrator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5342,7 +5342,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/7f73a8ba-548b-4d29-abc5-03da62466c0a")
 		(sheetname "/")
-		(sheetfile "Differentiator.kicad_sch")
+		(sheetfile "Integrator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5503,7 +5503,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/c38c3401-b340-446f-9ca8-1c81f199760c")
 		(sheetname "/")
-		(sheetfile "Differentiator.kicad_sch")
+		(sheetfile "Integrator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5713,7 +5713,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/974c4b83-64d8-4ab0-b555-37dc79f3d60c")
 		(sheetname "/")
-		(sheetfile "Differentiator.kicad_sch")
+		(sheetfile "Integrator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5861,7 +5861,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/58cfdb54-618a-4b15-ab37-0ddec40706d5")
 		(sheetname "/")
-		(sheetfile "Differentiator.kicad_sch")
+		(sheetfile "Integrator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6022,7 +6022,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/3d4ed1b2-e774-4bff-b1a7-b56b6f0da181")
 		(sheetname "/")
-		(sheetfile "Differentiator.kicad_sch")
+		(sheetfile "Integrator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6225,7 +6225,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/f097480e-dd65-44f7-aa4a-6dbee751bf0f")
 		(sheetname "/")
-		(sheetfile "Differentiator.kicad_sch")
+		(sheetfile "Integrator.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -6420,7 +6420,7 @@
 		)
 		(path "/895d2c6a-6383-4949-af9f-660210a50353")
 		(sheetname "/")
-		(sheetfile "Differentiator.kicad_sch")
+		(sheetfile "Integrator.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7607,7 +7607,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/b72b2036-e278-4802-9f44-6f68b2841e61")
 		(sheetname "/")
-		(sheetfile "Differentiator.kicad_sch")
+		(sheetfile "Integrator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7766,7 +7766,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/68ad7a7f-c7d5-4fb0-9c8a-acdf143bacb7")
 		(sheetname "/")
-		(sheetfile "Differentiator.kicad_sch")
+		(sheetfile "Integrator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7925,7 +7925,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/2e0880a3-ce3c-40f2-957e-e84f58356270")
 		(sheetname "/")
-		(sheetfile "Differentiator.kicad_sch")
+		(sheetfile "Integrator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8097,7 +8097,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/f5f22742-399c-4aa1-ab51-64e97fc6739f")
 		(sheetname "/")
-		(sheetfile "Differentiator.kicad_sch")
+		(sheetfile "Integrator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8307,7 +8307,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/da663a85-d697-4c72-976d-e01b715b513c")
 		(sheetname "/")
-		(sheetfile "Differentiator.kicad_sch")
+		(sheetfile "Integrator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8617,7 +8617,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/a80fe1ca-c262-494d-a86f-7afccc0c0266")
 		(sheetname "/")
-		(sheetfile "Differentiator.kicad_sch")
+		(sheetfile "Integrator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8781,7 +8781,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/d04f77b8-7715-423c-8c73-ddb42af3b7e2")
 		(sheetname "/")
-		(sheetfile "Differentiator.kicad_sch")
+		(sheetfile "Integrator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8934,7 +8934,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/177092a9-471d-46df-9fb2-8b62b96dc2d3")
 		(sheetname "/")
-		(sheetfile "Differentiator.kicad_sch")
+		(sheetfile "Integrator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -9087,7 +9087,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/4b07179f-558e-48f1-8cab-59ae7fd4b075")
 		(sheetname "/")
-		(sheetfile "Differentiator.kicad_sch")
+		(sheetfile "Integrator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -9240,7 +9240,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/cb57d6ad-6ddf-45cf-92b6-eb2361e2d4dd")
 		(sheetname "/")
-		(sheetfile "Differentiator.kicad_sch")
+		(sheetfile "Integrator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -50792,7 +50792,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/ae260910-4c4e-4a05-b18e-fbf3c9c74d09")
 		(sheetname "/")
-		(sheetfile "Differentiator.kicad_sch")
+		(sheetfile "Integrator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -108540,7 +108540,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/9e0f6abb-dc5a-49f7-8f58-b4d862357395")
 		(sheetname "/")
-		(sheetfile "Differentiator.kicad_sch")
+		(sheetfile "Integrator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -108693,7 +108693,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/a05da45b-31e4-4461-9afe-0dce724a8a2a")
 		(sheetname "/")
-		(sheetfile "Differentiator.kicad_sch")
+		(sheetfile "Integrator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -108858,7 +108858,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/dcb9f565-f698-490b-8007-0931baa013f8")
 		(sheetname "/")
-		(sheetfile "Differentiator.kicad_sch")
+		(sheetfile "Integrator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -109023,7 +109023,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/8ffe3b6e-2951-456a-b3d6-64ba928c9836")
 		(sheetname "/")
-		(sheetfile "Differentiator.kicad_sch")
+		(sheetfile "Integrator.kicad_sch")
 		(units
 			(unit
 				(name "A")

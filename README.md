@@ -11,7 +11,7 @@ Centralized repository for all Team Anveshak KiCad PCB schematics, board layouts
 | Project Folder | Description |
 |---|---|
 | `CAN_Module/` | CAN transceiver plug-in module |
-| `Differentiator/` | ESP32-based differentiator / integration board |
+| `Integrator/` | ESP32-based integrator board |
 | `GD_test_itr_3/` | Gate driver test board (iteration 3) |
 | `PSDB_Board/` | Power Supply & Distribution Board |
 | `STM32DevBoard/` | STM32F4 development board |
