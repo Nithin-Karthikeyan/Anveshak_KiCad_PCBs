@@ -7,6 +7,16 @@
 		(legacy_teardrops no)
 	)
 	(paper "A4")
+	(title_block
+		(title "CAN_Module_PCB")
+		(date "2026-09-15")
+		(rev "1")
+		(company "${TEAM}")
+		(comment 1 "${COPYRIGHT}")
+		(comment 2 "${LICENSE}")
+		(comment 3 "${REPO}")
+		(comment 4 "Made by Nharen")
+	)
 	(layers
 		(0 "F.Cu" signal)
 		(2 "B.Cu" signal)
@@ -126,6 +136,10 @@
 			(outputdirectory "")
 		)
 	)
+	(property "COPYRIGHT" "© Team Anveshak 2026")
+	(property "LICENSE" "Licensed under CERN-OHL-S v2")
+	(property "REPO" "Source: https://github.com/TeamAnveshak/Anveshak-Kicad-PCBs")
+	(property "TEAM" "Anveshak")
 	(footprint "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 		(layer "F.Cu")
 		(uuid "01277c58-9aee-4265-9f7b-115cc7ffbb95")
