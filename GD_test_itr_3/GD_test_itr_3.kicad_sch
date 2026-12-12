@@ -4,6 +4,14 @@
 	(generator_version "10.0")
 	(uuid "22ffc6b2-66df-44cb-ba86-e00a9f2395c1")
 	(paper "A4")
+	(title_block
+		(title "Custom Motor Driver")
+		(company "Anveshak")
+		(comment 1 "© Team Anveshak 2026")
+		(comment 2 "Licensed under CERN-OHL-S v2")
+		(comment 3 "https://github.com/TeamAnveshak/Anveshak-Kicad-PCBs")
+		(comment 4 "Made by Mohammad Rafee")
+	)
 	(lib_symbols
 		(symbol "Connector:Conn_01x05_Pin"
 			(pin_names
@@ -3353,6 +3361,18 @@
 			(embedded_fonts no)
 		)
 	)
+	(rectangle
+		(start 228.6 44.45)
+		(end 281.94 82.55)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "cee4ff58-1c48-489d-aa83-50c193dfdb77")
+	)
 	(text "Check the pin mapping for the \nmosfets and the XT connectors"
 		(exclude_from_sim no)
 		(at 223.52 26.162 0)
@@ -3362,6 +3382,26 @@
 			)
 		)
 		(uuid "31cd0f9c-29e0-4683-990d-1b3c19b7b649")
+	)
+	(text "LICENSE\n\nCopyright Team Anveshak 2026.\n\nThis source describes Open Hardware and is\nlicensed under the CERN-OHL-S v2.\n\nYou may redistribute and modify this source\nand make products using it under the terms\nof the CERN-OHL-S v2\n(https://ohwr.org/cern_ohl_s_v2.txt).\n\nThis source is distributed WITHOUT ANY EXPRESS\nOR IMPLIED WARRANTY, INCLUDING OF\nMERCHANTABILITY, SATISFACTORY QUALITY AND\nFITNESS FOR A PARTICULAR PURPOSE. Please see\nthe CERN-OHL-S v2 for applicable conditions.\n\nSource location:\nhttps://github.com/TeamAnveshak/Anveshak-Kicad-PCBs"
+		(exclude_from_sim no)
+		(at 256.54 63.5 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+		)
+		(uuid "7714bc3a-f3b3-4a45-abf5-c1b5e734dc95")
+	)
+	(text ""
+		(exclude_from_sim no)
+		(at 241.3 52.07 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+		)
+		(uuid "a403d550-cec2-4f20-af5a-366abffed9e1")
 	)
 	(junction
 		(at 247.65 109.22)
@@ -4047,7 +4087,7 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 66.04) (xy 210.82 66.04)
+			(xy 181.61 54.61) (xy 187.96 54.61)
 		)
 		(stroke
 			(width 0)
@@ -4307,7 +4347,7 @@
 	)
 	(wire
 		(pts
-			(xy 229.87 66.04) (xy 236.22 66.04)
+			(xy 207.01 54.61) (xy 213.36 54.61)
 		)
 		(stroke
 			(width 0)
@@ -4347,7 +4387,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 52.07) (xy 215.9 55.88)
+			(xy 193.04 40.64) (xy 193.04 44.45)
 		)
 		(stroke
 			(width 0)
@@ -4447,7 +4487,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 66.04) (xy 196.85 66.04)
+			(xy 167.64 54.61) (xy 173.99 54.61)
 		)
 		(stroke
 			(width 0)
@@ -4587,7 +4627,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 66.04) (xy 222.25 66.04)
+			(xy 193.04 54.61) (xy 199.39 54.61)
 		)
 		(stroke
 			(width 0)
@@ -4797,7 +4837,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 66.04) (xy 210.82 69.85)
+			(xy 187.96 54.61) (xy 187.96 58.42)
 		)
 		(stroke
 			(width 0)
@@ -5117,7 +5157,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 63.5) (xy 215.9 66.04)
+			(xy 193.04 52.07) (xy 193.04 54.61)
 		)
 		(stroke
 			(width 0)
@@ -5127,7 +5167,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 63.5) (xy 190.5 66.04)
+			(xy 167.64 52.07) (xy 167.64 54.61)
 		)
 		(stroke
 			(width 0)
@@ -5597,7 +5637,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 52.07) (xy 190.5 55.88)
+			(xy 167.64 40.64) (xy 167.64 44.45)
 		)
 		(stroke
 			(width 0)
@@ -5897,7 +5937,7 @@
 	)
 	(wire
 		(pts
-			(xy 236.22 66.04) (xy 236.22 69.85)
+			(xy 213.36 54.61) (xy 213.36 58.42)
 		)
 		(stroke
 			(width 0)
@@ -6246,7 +6286,7 @@
 		(uuid "4623d2d0-339c-4ef6-abbd-a72c1ee63fc8")
 	)
 	(label "DVDD"
-		(at 215.9 52.07 0)
+		(at 193.04 40.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6626,7 +6666,7 @@
 		(uuid "cd7c8ddd-24a3-4095-b6e8-25f4b442a33f")
 	)
 	(label "VM"
-		(at 190.5 52.07 0)
+		(at 167.64 40.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7682,7 +7722,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 215.9 59.69 0)
+		(at 193.04 48.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7693,7 +7733,7 @@
 		(fields_autoplaced yes)
 		(uuid "13d32548-f997-493a-99ed-c851910c3a1c")
 		(property "Reference" "R24"
-			(at 218.44 58.4199 0)
+			(at 195.58 46.9899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7704,7 +7744,7 @@
 			)
 		)
 		(property "Value" "330"
-			(at 218.44 60.9599 0)
+			(at 195.58 49.5299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7715,7 +7755,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 214.122 59.69 90)
+			(at 191.262 48.26 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7726,7 +7766,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 215.9 59.69 0)
+			(at 193.04 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7737,7 +7777,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 215.9 59.69 0)
+			(at 193.04 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9375,7 +9415,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 200.66 66.04 180)
+		(at 177.8 54.61 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9386,7 +9426,7 @@
 		(fields_autoplaced yes)
 		(uuid "4d641106-b403-4e7f-9de0-3f0339ba7a75")
 		(property "Reference" "D6"
-			(at 202.2475 58.42 0)
+			(at 179.3875 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9396,7 +9436,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 202.2475 60.96 0)
+			(at 179.3875 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9406,7 +9446,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
-			(at 200.66 66.04 0)
+			(at 177.8 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9417,7 +9457,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 200.66 66.04 0)
+			(at 177.8 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9428,7 +9468,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 200.66 66.04 0)
+			(at 177.8 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9439,7 +9479,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 200.66 66.04 0)
+			(at 177.8 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12555,7 +12595,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 210.82 69.85 0)
+		(at 187.96 58.42 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12566,7 +12606,7 @@
 		(fields_autoplaced yes)
 		(uuid "ae997087-a141-49d3-b9f0-4a171493b5a8")
 		(property "Reference" "#PWR017"
-			(at 210.82 76.2 0)
+			(at 187.96 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12577,7 +12617,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 210.82 74.93 0)
+			(at 187.96 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12587,7 +12627,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 210.82 69.85 0)
+			(at 187.96 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12598,7 +12638,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 210.82 69.85 0)
+			(at 187.96 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12609,7 +12649,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 210.82 69.85 0)
+			(at 187.96 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12875,7 +12915,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 190.5 59.69 0)
+		(at 167.64 48.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12886,7 +12926,7 @@
 		(fields_autoplaced yes)
 		(uuid "b9a6fa51-96d5-46b3-a589-2fc27a708781")
 		(property "Reference" "R20"
-			(at 193.04 58.4199 0)
+			(at 170.18 46.9899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12897,7 +12937,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 193.04 60.9599 0)
+			(at 170.18 49.5299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12908,7 +12948,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 188.722 59.69 90)
+			(at 165.862 48.26 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12919,7 +12959,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 190.5 59.69 0)
+			(at 167.64 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12930,7 +12970,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 190.5 59.69 0)
+			(at 167.64 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14943,7 +14983,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 226.06 66.04 180)
+		(at 203.2 54.61 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14954,7 +14994,7 @@
 		(fields_autoplaced yes)
 		(uuid "f80269dc-a0ef-45f8-b0f5-23dd8e48c41a")
 		(property "Reference" "D7"
-			(at 227.6475 58.42 0)
+			(at 204.7875 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14964,7 +15004,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 227.6475 60.96 0)
+			(at 204.7875 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14974,7 +15014,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
-			(at 226.06 66.04 0)
+			(at 203.2 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14985,7 +15025,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 226.06 66.04 0)
+			(at 203.2 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14996,7 +15036,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 226.06 66.04 0)
+			(at 203.2 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15007,7 +15047,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 226.06 66.04 0)
+			(at 203.2 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15201,7 +15241,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 236.22 69.85 0)
+		(at 213.36 58.42 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15212,7 +15252,7 @@
 		(fields_autoplaced yes)
 		(uuid "faf4a7f1-dea1-4f77-a106-f2456f87fefd")
 		(property "Reference" "#PWR018"
-			(at 236.22 76.2 0)
+			(at 213.36 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15223,7 +15263,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 236.22 74.93 0)
+			(at 213.36 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15233,7 +15273,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 236.22 69.85 0)
+			(at 213.36 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15244,7 +15284,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 236.22 69.85 0)
+			(at 213.36 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15255,7 +15295,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 236.22 69.85 0)
+			(at 213.36 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -7,7 +7,12 @@
 	(title_block
 		(title "CAN_Module_Schematic")
 		(date "2026-09-15")
-		(rev "2")
+		(rev "1")
+		(company "${TEAM}")
+		(comment 1 "${COPYRIGHT}")
+		(comment 2 "${LICENSE}")
+		(comment 3 "${REPO}")
+		(comment 4 "Made by Nharen")
 	)
 	(lib_symbols
 		(symbol "Connector:Conn_01x02_Pin"
@@ -1704,8 +1709,8 @@
 		(uuid "0741ff52-6f83-4a7e-ba41-f6cef7d149e4")
 	)
 	(rectangle
-		(start 67.31 125.73)
-		(end 119.38 170.18)
+		(start 83.82 125.73)
+		(end 135.89 170.18)
 		(stroke
 			(width 0)
 			(type default)
@@ -1752,6 +1757,18 @@
 		(uuid "bf7bebd6-7014-4b77-84dd-8319822d1195")
 	)
 	(rectangle
+		(start 12.7 144.78)
+		(end 78.74 196.85)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "cb307449-df21-4b56-bd53-1231ff782636")
+	)
+	(rectangle
 		(start 184.15 24.13)
 		(end 240.03 67.31)
 		(stroke
@@ -1783,9 +1800,19 @@
 		)
 		(uuid "78b726b1-0a2d-4466-a424-60187319ee9a")
 	)
+	(text "LICENSE\n\nCopyright Team Anveshak 2026.\n\nThis source describes Open Hardware and is\nlicensed under the CERN-OHL-S v2.\n\nYou may redistribute and modify this source\nand make products using it under the terms\nof the CERN-OHL-S v2\n(https://ohwr.org/cern_ohl_s_v2.txt).\n\nThis source is distributed WITHOUT ANY EXPRESS\nOR IMPLIED WARRANTY, INCLUDING OF\nMERCHANTABILITY, SATISFACTORY QUALITY AND\nFITNESS FOR A PARTICULAR PURPOSE. Please see\nthe CERN-OHL-S v2 for applicable conditions.\n\nSource location:\nhttps://github.com/TeamAnveshak/Anveshak-Kicad-PCBs"
+		(exclude_from_sim no)
+		(at 43.942 172.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "7c85a254-0235-4962-bb70-9d0817b7a4c1")
+	)
 	(text "I/O_Segment\n"
 		(exclude_from_sim no)
-		(at 77.978 129.794 0)
+		(at 94.488 129.794 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1850,7 +1877,7 @@
 		(uuid "0ec58f30-7d6f-4ac1-bf30-c1595cd3e61d")
 	)
 	(label "TXD"
-		(at 83.82 147.32 0)
+		(at 100.33 147.32 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1890,7 +1917,7 @@
 		(uuid "26f9ce1c-19ec-46e2-bfd9-2c9f88e7e136")
 	)
 	(label "RXD"
-		(at 83.82 149.86 0)
+		(at 100.33 149.86 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1930,7 +1957,7 @@
 		(uuid "669555d9-406a-43e3-8d51-c9afcbedfda2")
 	)
 	(label "CAN_N"
-		(at 107.95 152.4 0)
+		(at 124.46 152.4 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1970,7 +1997,7 @@
 		(uuid "b3d38449-f06d-447d-b350-ae430bf69e7b")
 	)
 	(label "5V"
-		(at 83.82 152.4 0)
+		(at 100.33 152.4 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1990,7 +2017,7 @@
 		(uuid "c7f53957-f22d-4ebb-8e75-3ad285c71322")
 	)
 	(label "3v3"
-		(at 83.82 154.94 0)
+		(at 100.33 154.94 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2010,7 +2037,7 @@
 		(uuid "d026af6e-819a-4d81-a7df-0295c4684f5b")
 	)
 	(label "CAN_P"
-		(at 107.95 149.86 0)
+		(at 124.46 149.86 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2233,7 +2260,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 83.82 157.48 0)
+		(at 100.33 157.48 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2244,7 +2271,7 @@
 		(fields_autoplaced yes)
 		(uuid "0ab1751c-3ff3-4919-8254-b90cd76b7487")
 		(property "Reference" "#PWR06"
-			(at 83.82 163.83 0)
+			(at 100.33 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2255,7 +2282,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 83.82 162.56 0)
+			(at 100.33 162.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2265,7 +2292,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 83.82 157.48 0)
+			(at 100.33 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2276,7 +2303,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 83.82 157.48 0)
+			(at 100.33 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2287,7 +2314,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 83.82 157.48 0)
+			(at 100.33 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2390,7 +2417,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 102.87 149.86 0)
+		(at 119.38 149.86 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2400,7 +2427,7 @@
 		(dnp no)
 		(uuid "0e827719-62e6-42d8-8213-553105954403")
 		(property "Reference" "CAN_Bus_Headers1"
-			(at 103.378 143.51 0)
+			(at 119.888 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2410,7 +2437,7 @@
 			)
 		)
 		(property "Value" "CAN_Bus_Headers"
-			(at 103.632 145.796 0)
+			(at 120.142 145.796 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2420,7 +2447,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
-			(at 102.87 149.86 0)
+			(at 119.38 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2431,7 +2458,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 102.87 149.86 0)
+			(at 119.38 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2442,7 +2469,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 102.87 149.86 0)
+			(at 119.38 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3213,7 +3240,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x05_Pin")
-		(at 78.74 152.4 0)
+		(at 95.25 152.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3223,7 +3250,7 @@
 		(dnp no)
 		(uuid "79cfbf9a-ccd0-414b-a471-874bcdf551f4")
 		(property "Reference" "Input_Headers1"
-			(at 78.994 141.732 0)
+			(at 95.504 141.732 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3233,7 +3260,7 @@
 			)
 		)
 		(property "Value" "Input_Headers"
-			(at 79.502 144.272 0)
+			(at 96.012 144.272 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3243,7 +3270,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical"
-			(at 78.74 152.4 0)
+			(at 95.25 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3254,7 +3281,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 78.74 152.4 0)
+			(at 95.25 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3265,7 +3292,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x05, script generated"
-			(at 78.74 152.4 0)
+			(at 95.25 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

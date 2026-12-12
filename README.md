@@ -80,6 +80,15 @@ CAN_Module/
 
 ## License
 
-This hardware design is licensed under the [CERN Open Hardware Licence Version 2 - Strongly Reciprocal (CERN-OHL-S v2)](LICENSE).
+Copyright © 2026 Team Anveshak, IIT Madras.
 
-Any modifications, adaptations, or derivative works must also be released under the CERN-OHL-S v2 license. Attribution to **Team Anveshak, IIT Madras**—along with a link to this repository—must be clearly retained in all documentation and visibly marked on derivative PCBs (via silkscreen text or graphics) and physical hardware assemblies.
+The hardware designs in this repository are licensed under the
+[CERN Open Hardware Licence Version 2 – Strongly Reciprocal (CERN-OHL-S v2)](LICENSE).
+
+SPDX-License-Identifier: CERN-OHL-S-2.0
+
+If you distribute modified versions of these designs, or products made from them,
+you must release the modified design files under CERN-OHL-S v2 and retain all
+copyright and licence notices.
+
+Source location: https://github.com/TeamAnveshak/Anveshak-Kicad-PCBs
