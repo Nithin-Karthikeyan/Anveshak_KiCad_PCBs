@@ -7,6 +7,16 @@
 		(legacy_teardrops no)
 	)
 	(paper "A4")
+	(title_block
+		(title "CAN Integration PCB")
+		(date "2026-11-02")
+		(rev "1")
+		(company "Anveshak")
+		(comment 1 "© Team Anveshak 2026")
+		(comment 2 "Licensed under CERN-OHL-S v2")
+		(comment 3 "https://github.com/TeamAnveshak/Anveshak-Kicad-PCBs")
+		(comment 4 "Made by Nikhil & Nharen")
+	)
 	(layers
 		(0 "F.Cu" signal)
 		(2 "B.Cu" signal)

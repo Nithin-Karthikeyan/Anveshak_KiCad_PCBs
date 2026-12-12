@@ -7,6 +7,15 @@
 		(legacy_teardrops no)
 	)
 	(paper "A4")
+	(title_block
+		(title "STM_Dev_Board")
+		(date "2026-9-16")
+		(rev "1")
+		(company "© Team Anveshak 2026")
+		(comment 1 "Licensed under CERN-OHL-S v2")
+		(comment 2 "https://github.com/TeamAnveshak/Anveshak-Kicad-PCBs")
+		(comment 3 "Made by Neelkanth & Zakaria")
+	)
 	(layers
 		(0 "F.Cu" signal)
 		(2 "B.Cu" signal)
