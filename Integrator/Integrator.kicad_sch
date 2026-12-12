@@ -4,6 +4,16 @@
 	(generator_version "10.0")
 	(uuid "be7cbbda-ce1e-49c7-823f-2b341177db8f")
 	(paper "A4")
+	(title_block
+		(title "CAN Integration PCB")
+		(date "2026-11-02")
+		(rev "1")
+		(company "Anveshak")
+		(comment 1 "© Team Anveshak 2026")
+		(comment 2 "Licensed under CERN-OHL-S v2")
+		(comment 3 "https://github.com/TeamAnveshak/Anveshak-Kicad-PCBs")
+		(comment 4 "Made by Nikhil & Nharen")
+	)
 	(lib_symbols
 		(symbol "74xGxx:74AHCT1G125"
 			(exclude_from_sim no)
@@ -4247,6 +4257,16 @@
 			(type none)
 		)
 		(uuid "bf45203d-c27b-47cd-af92-443b431f02ce")
+	)
+	(text "LICENSE\n\nCopyright Team Anveshak 2026.\n\nThis source describes Open Hardware and is\nlicensed under the CERN-OHL-S v2.\n\nYou may redistribute and modify this source\nand make products using it under the terms\nof the CERN-OHL-S v2\n(https://ohwr.org/cern_ohl_s_v2.txt).\n\nThis source is distributed WITHOUT ANY EXPRESS\nOR IMPLIED WARRANTY, INCLUDING OF\nMERCHANTABILITY, SATISFACTORY QUALITY AND\nFITNESS FOR A PARTICULAR PURPOSE. Please see\nthe CERN-OHL-S v2 for applicable conditions.\n\nSource location:\nhttps://github.com/TeamAnveshak/Anveshak-Kicad-PCBs"
+		(exclude_from_sim no)
+		(at 252.984 129.794 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "35bade3c-6cc4-4151-b4a5-c61f22311b99")
 	)
 	(text "C3, C4, C5 (100nF): decoupling caps for RGB1, RGB2 and U2.\nPLACE each within 2-3 mm of its part's VDD/VCC and GND pins,\nwith short, direct traces to both."
 		(exclude_from_sim no)

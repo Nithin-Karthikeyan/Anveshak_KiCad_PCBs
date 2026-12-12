@@ -68,3 +68,20 @@ git add <Project_Name>
 git commit -m "feat(<subsystem>): initialize <Project_Name> KiCad project"
 git push -u origin PCB/<project-name>
 ```
+
+---
+
+## License
+
+Copyright © 2026 Team Anveshak, IIT Madras.
+
+The hardware designs in this repository are licensed under the
+[CERN Open Hardware Licence Version 2 – Strongly Reciprocal (CERN-OHL-S v2)](LICENSE).
+
+SPDX-License-Identifier: CERN-OHL-S-2.0
+
+If you distribute modified versions of these designs, or products made from them,
+you must release the modified design files under CERN-OHL-S v2 and retain all
+copyright and licence notices.
+
+Source location: https://github.com/TeamAnveshak/Anveshak-Kicad-PCBs

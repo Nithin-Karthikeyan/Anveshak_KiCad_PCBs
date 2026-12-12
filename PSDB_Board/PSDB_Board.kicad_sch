@@ -9,6 +9,10 @@
 		(date "2026-10-19")
 		(rev "1")
 		(company "Anveshak")
+		(comment 1 "© Team Anveshak 2026")
+		(comment 2 "Licensed under CERN-OHL-S v2")
+		(comment 3 "https://github.com/TeamAnveshak/Anveshak-Kicad-PCBs")
+		(comment 4 "Made by Neelkanth, Nikhil & Zakaria")
 	)
 	(lib_symbols
 		(symbol "+3.3V_10"
@@ -8290,6 +8294,16 @@
 			(type none)
 		)
 		(uuid "fa3e5e0e-38bf-4f35-960d-56355b1d653f")
+	)
+	(text "LICENSE\n\nCopyright Team Anveshak 2026.\n\nThis source describes Open Hardware and is\nlicensed under the CERN-OHL-S v2.\n\nYou may redistribute and modify this source\nand make products using it under the terms\nof the CERN-OHL-S v2\n(https://ohwr.org/cern_ohl_s_v2.txt).\n\nThis source is distributed WITHOUT ANY EXPRESS\nOR IMPLIED WARRANTY, INCLUDING OF\nMERCHANTABILITY, SATISFACTORY QUALITY AND\nFITNESS FOR A PARTICULAR PURPOSE. Please see\nthe CERN-OHL-S v2 for applicable conditions.\n\nSource location:\nhttps://github.com/TeamAnveshak/Anveshak-Kicad-PCBs"
+		(exclude_from_sim no)
+		(at 44.704 74.93 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "65e6673f-a37b-4b78-8149-19663e3af951")
 	)
 	(text "ORIN0 Transciever\n"
 		(exclude_from_sim no)
