@@ -89,6 +89,7 @@
 		)
 		(capping no)
 		(filling no)
+		(zone_defaults)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -968,7 +969,7 @@
 			)
 		)
 	)
-	(footprint "MyFootprints:RelayERC_12x4"
+	(footprint "Anveshak_Footprints:RelayERC_12x4_pcb"
 		(layer "F.Cu")
 		(uuid "0eafb1cc-c715-4496-82e6-81048390f6dd")
 		(at 26.5138 400.1298 180)
@@ -3569,7 +3570,7 @@
 			)
 		)
 	)
-	(footprint "MyFootprints:BigBuck_Mount"
+	(footprint "Anveshak_Footprints:BigBuck_Mount_pcb"
 		(layer "F.Cu")
 		(uuid "211a812a-9d8e-4d1d-84eb-8b1843f410a6")
 		(at 95.4864 348.6984 90)
@@ -5830,7 +5831,7 @@
 			)
 		)
 	)
-	(footprint "MyFootprints:xt90"
+	(footprint "Anveshak_Footprints:XT90_pcb"
 		(layer "F.Cu")
 		(uuid "2ef65868-3523-4c41-88e7-7cb06942d7cd")
 		(at 73.787 448.056 180)
@@ -9937,7 +9938,7 @@
 			)
 		)
 	)
-	(footprint "MyFootprints:XL4015_Module"
+	(footprint "Anveshak_Footprints:XL4015_Module_pcb"
 		(layer "F.Cu")
 		(uuid "4c736ad0-8886-47d9-b522-ffd47fcdd5c5")
 		(at 94.837 348.107 -90)
@@ -14659,7 +14660,7 @@
 			)
 		)
 	)
-	(footprint "MyFootprints:xt90"
+	(footprint "Anveshak_Footprints:XT90_pcb"
 		(layer "F.Cu")
 		(uuid "6c53f8c0-8a0c-45c3-b19d-4bc580e960f7")
 		(at 28.443 448.056 180)
@@ -21441,7 +21442,7 @@
 			)
 		)
 	)
-	(footprint "MyFootprints:RelayERC_12x4"
+	(footprint "Anveshak_Footprints:RelayERC_12x4_pcb"
 		(layer "F.Cu")
 		(uuid "ab846c44-b169-4e7e-b5ed-a1a001343784")
 		(at 72.3646 400.7866 180)

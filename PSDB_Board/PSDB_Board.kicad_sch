@@ -10,7 +10,7 @@
 		(rev "1")
 		(company "Anveshak")
 		(comment 1 "© Team Anveshak 2026")
-		(comment 2 "Licensed underCERN-OHL-S v2Licensed under CERN-OHL-S v2")
+		(comment 2 "Licensed under CERN-OHL-S v2")
 		(comment 3 "https://github.com/TeamAnveshak/Anveshak-Kicad-PCBs")
 		(comment 4 "Made by Neelkanth, Nikhil & Zakaria")
 	)
@@ -1572,6 +1572,154 @@
 						)
 					)
 					(number "87"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Anveshak_Symbols:XL4015_Module_sch"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "XL4015_Module"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Anveshak_Footprints:XL4015_Module_pcb"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "XL4015 5A adjustable buck module (non-isolated, IN- = OUT-)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "XL4015_Module_sch_0_1"
+				(rectangle
+					(start -7.62 5.08)
+					(end 7.62 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "XL4015_Module_sch_1_1"
+				(pin power_in line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "IN+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "IN-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 10.16 2.54 180)
+					(length 2.54)
+					(name "OUT+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -2.54 180)
+					(length 2.54)
+					(name "OUT-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -6607,154 +6755,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "buck_symbol:XL4015_Module"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 0 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "XL4015_Module"
-				(at 0 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "MyFootprints:XL4015_Module"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "XL4015 5A adjustable buck module (non-isolated, IN- = OUT-)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "XL4015_Module_0_1"
-				(rectangle
-					(start -7.62 5.08)
-					(end 7.62 -5.08)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "XL4015_Module_1_1"
-				(pin power_in line
-					(at -10.16 2.54 0)
-					(length 2.54)
-					(name "IN+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -10.16 -2.54 0)
-					(length 2.54)
-					(name "IN-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out line
-					(at 10.16 2.54 180)
-					(length 2.54)
-					(name "OUT+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 10.16 -2.54 180)
-					(length 2.54)
-					(name "OUT-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:+12V"
 			(power global)
 			(pin_numbers
@@ -8093,7 +8093,7 @@
 	)
 	(rectangle
 		(start 13.335 50.8)
-		(end 78.74 101.6)
+		(end 86.995 126.365)
 		(stroke
 			(width 0)
 			(type default)
@@ -8236,18 +8236,6 @@
 		(uuid "b3ad7f64-2cee-4a26-911b-2e929eec1504")
 	)
 	(rectangle
-		(start 99.06 41.91)
-		(end 128.27 81.28)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "c21456c1-5ef6-433d-a484-52b7d538d76c")
-	)
-	(rectangle
 		(start 104.14 85.09)
 		(end 148.59 156.21)
 		(stroke
@@ -8359,7 +8347,7 @@
 	)
 	(text "Big Buck mount\n"
 		(exclude_from_sim no)
-		(at 111.252 76.962 0)
+		(at 117.602 74.422 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8469,7 +8457,7 @@
 	)
 	(text "LICENSE\n\nCopyright Team Anveshak 2026.\n\nThis source describes Open Hardware and is\nlicensed under the CERN-OHL-S v2.\n\nYou may redistribute and modify this source\nand make products using it under the terms\nof the CERN-OHL-S v2\n(https://ohwr.org/cern_ohl_s_v2.txt).\n\nThis source is distributed WITHOUT ANY EXPRESS\nOR IMPLIED WARRANTY, INCLUDING OF\nMERCHANTABILITY, SATISFACTORY QUALITY AND\nFITNESS FOR A PARTICULAR PURPOSE. Please see\nthe CERN-OHL-S v2 for applicable conditions.\n\nSource location:\nhttps://github.com/TeamAnveshak/Anveshak-Kicad-PCBs"
 		(exclude_from_sim no)
-		(at 44.704 74.93 0)
+		(at 48.006 87.122 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12052,7 +12040,7 @@
 		(uuid "10c57f45-61ab-4a5c-9bdd-7e4f1d434a75")
 	)
 	(label "SCL"
-		(at 119.38 48.26 90)
+		(at 125.73 45.72 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12132,7 +12120,7 @@
 		(uuid "249a5e36-b7be-43e0-821f-e8b02cc7b292")
 	)
 	(label "SDA"
-		(at 109.22 48.26 90)
+		(at 115.57 45.72 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15850,7 +15838,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 109.22 52.07 180)
+		(at 115.57 49.53 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15860,7 +15848,7 @@
 		(dnp no)
 		(uuid "19097c0a-fb25-447d-b0a9-7533d4c53a3b")
 		(property "Reference" "R1"
-			(at 111.76 52.07 90)
+			(at 118.11 49.53 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15870,7 +15858,7 @@
 			)
 		)
 		(property "Value" "4.7k"
-			(at 105.41 52.07 90)
+			(at 111.76 49.53 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15880,7 +15868,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 110.998 52.07 90)
+			(at 117.348 49.53 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15891,7 +15879,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.22 52.07 0)
+			(at 115.57 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15902,7 +15890,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 109.22 52.07 0)
+			(at 115.57 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16194,7 +16182,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MyFootprints:RelayERC_12x4"
+		(property "Footprint" "Anveshak_Footprints:RelayERC_12x4_pcb"
 			(at 128.27 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -22989,7 +22977,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "MyFootprints:xt90"
+		(property "Footprint" "Anveshak_Footprints:XT90_pcb"
 			(at 63.5 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -25340,7 +25328,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 21.59 142.24 90)
+		(at 21.59 142.24 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -25350,7 +25338,7 @@
 		(dnp no)
 		(uuid "6e188f9e-ce7c-4dfa-99fe-5ef594b003cf")
 		(property "Reference" "R7"
-			(at 20.32 147.066 0)
+			(at 16.764 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25361,7 +25349,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 22.86 146.812 0)
+			(at 17.018 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25372,7 +25360,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 21.59 144.018 90)
+			(at 19.812 142.24 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27301,7 +27289,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MyFootprints:RelayERC_12x4"
+		(property "Footprint" "Anveshak_Footprints:RelayERC_12x4_pcb"
 			(at 128.27 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -28558,7 +28546,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 110.49 69.85 0)
+		(at 116.84 67.31 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -28569,7 +28557,7 @@
 		(fields_autoplaced yes)
 		(uuid "8d30ccf9-cbfc-44f5-aac6-41963a7b8f9a")
 		(property "Reference" "H1"
-			(at 113.03 68.5799 0)
+			(at 119.38 66.0399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28580,7 +28568,7 @@
 			)
 		)
 		(property "Value" "MountingHole"
-			(at 113.03 71.1199 0)
+			(at 119.38 68.5799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28590,8 +28578,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MyFootprints:BigBuck_Mount"
-			(at 110.49 69.85 0)
+		(property "Footprint" "Anveshak_Footprints:BigBuck_Mount_pcb"
+			(at 116.84 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28602,7 +28590,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 110.49 69.85 0)
+			(at 116.84 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28613,7 +28601,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 110.49 69.85 0)
+			(at 116.84 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29031,7 +29019,7 @@
 		)
 	)
 	(symbol
-		(lib_id "buck_symbol:XL4015_Module")
+		(lib_id "Anveshak_Symbols:XL4015_Module_sch")
 		(at 124.46 173.99 0)
 		(unit 1)
 		(body_style 1)
@@ -29062,7 +29050,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MyFootprints:XL4015_Module"
+		(property "Footprint" "Anveshak_Footprints:XL4015_Module_pcb"
 			(at 124.46 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -32574,7 +32562,7 @@
 	(symbol
 		(lib_name "+3.3V_3")
 		(lib_id "power:+3.3V")
-		(at 119.38 55.88 180)
+		(at 125.73 53.34 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -32585,7 +32573,7 @@
 		(fields_autoplaced yes)
 		(uuid "afde9c84-b95a-47e2-ad53-1fc136f32ad5")
 		(property "Reference" "#PWR061"
-			(at 119.38 52.07 0)
+			(at 125.73 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32596,7 +32584,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 119.38 60.96 0)
+			(at 125.73 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -32606,7 +32594,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 119.38 55.88 0)
+			(at 125.73 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32617,7 +32605,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 119.38 55.88 0)
+			(at 125.73 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32628,7 +32616,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 119.38 55.88 0)
+			(at 125.73 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33046,7 +33034,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 119.38 52.07 180)
+		(at 125.73 49.53 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -33056,7 +33044,7 @@
 		(dnp no)
 		(uuid "b425f9a8-d795-4bc2-be73-ecfe4eaeddbd")
 		(property "Reference" "R2"
-			(at 122.936 52.07 90)
+			(at 129.286 49.53 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33066,7 +33054,7 @@
 			)
 		)
 		(property "Value" "4.7k"
-			(at 115.57 52.07 90)
+			(at 121.92 49.53 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33076,7 +33064,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 121.158 52.07 90)
+			(at 127.508 49.53 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33087,7 +33075,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 119.38 52.07 0)
+			(at 125.73 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33098,7 +33086,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 119.38 52.07 0)
+			(at 125.73 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38227,7 +38215,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "MyFootprints:xt90"
+		(property "Footprint" "Anveshak_Footprints:XT90_pcb"
 			(at 30.48 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -39546,7 +39534,7 @@
 	(symbol
 		(lib_name "+3.3V_3")
 		(lib_id "power:+3.3V")
-		(at 109.22 55.88 180)
+		(at 115.57 53.34 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -39557,7 +39545,7 @@
 		(fields_autoplaced yes)
 		(uuid "f029ebe7-e425-493b-ba91-da7292e2cd05")
 		(property "Reference" "#PWR060"
-			(at 109.22 52.07 0)
+			(at 115.57 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39568,7 +39556,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 109.22 60.96 0)
+			(at 115.57 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -39578,7 +39566,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 109.22 55.88 0)
+			(at 115.57 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39589,7 +39577,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.22 55.88 0)
+			(at 115.57 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39600,7 +39588,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 109.22 55.88 0)
+			(at 115.57 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

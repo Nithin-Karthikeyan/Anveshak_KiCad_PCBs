@@ -16697,7 +16697,7 @@
 			)
 		)
 	)
-	(footprint "TI_logo:TI_logo"
+	(footprint "Anveshak_Footprints:TI_Logo_pcb"
 		(layer "B.Cu")
 		(uuid "0504511e-ab2b-477f-8c1b-7c5ae9f10dc8")
 		(at 185.550025 103.332847 180)
@@ -17098,7 +17098,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "logos:Anveshak_logo"
+	(footprint "Anveshak_Footprints:Anveshak_Logo_pcb"
 		(layer "B.Cu")
 		(uuid "11e3bc5c-250b-4640-91c0-cb2671115e22")
 		(at 117.819398 99.387811 -90)
